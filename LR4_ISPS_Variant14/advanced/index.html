@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерфейс оператора РЛС</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Внутренний CSS: дополнительное правило для панели помех -->
+    <style>
+        .interference-summary {
+            color: rgb(255, 228, 190);
+            letter-spacing: 0.4px;
+        }
+
+        /* Это правило слабее селектора #radar-panel .panel-heading */
+        .panel-heading {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <header class="radar-header">
+        <div>
+            <p class="eyebrow">Радиолокационная система / учебный режим</p>
+            <h1 id="radar-title">Интерфейс оператора РЛС</h1>
+            <p class="radar-subtitle">Секторы обзора, воздушные цели и помеховая обстановка</p>
+        </div>
+        <div class="header-status">
+            <span class="live-indicator"></span>
+            <span style="color: #b7f0cc;">Система активна</span>
+        </div>
+    </header>
+
+    <nav class="radar-nav" aria-label="Основная навигация">
+        <ul>
+            <li><a href="#sectors">Секторы</a></li>
+            <li><a href="#targets">Цели</a></li>
+            <li><a href="#interference">Помехи</a></li>
+            <li><a href="#event-log">Журнал</a></li>
+        </ul>
+    </nav>
+
+    <main id="radar-panel">
+        <section class="panel-section" id="sectors">
+            <div class="section-heading">
+                <h2 class="panel-heading">Секторы обзора</h2>
+                <span class="section-tag">Обзор 360°</span>
+            </div>
+            <div class="sector-grid">
+                <article class="sector-card">
+                    <p class="sector-name">Сектор A</p>
+                    <p class="sector-direction">000° - 090°</p>
+                    <p class="sector-state state--normal">Наблюдение</p>
+                </article>
+                <article class="sector-card sector-card--attention">
+                    <p class="sector-name">Сектор B</p>
+                    <p class="sector-direction">090° - 180°</p>
+                    <p class="sector-state state--attention">Помехи</p>
+                </article>
+                <article class="sector-card">
+                    <p class="sector-name">Сектор C</p>
+                    <p class="sector-direction">180° - 270°</p>
+                    <p class="sector-state state--normal">Наблюдение</p>
+                </article>
+                <article class="sector-card">
+                    <p class="sector-name">Сектор D</p>
+                    <p class="sector-direction">270° - 360°</p>
+                    <p class="sector-state state--normal">Наблюдение</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="panel-section" id="targets">
+            <div class="section-heading">
+                <h2 class="panel-heading">Карточки целей</h2>
+                <form class="search-form" action="#" method="get">
+                    <label for="target-search">Поиск по идентификатору</label>
+                    <input id="target-search" type="text" name="target" placeholder="Например, T-204">
+                </form>
+            </div>
+
+            <div class="target-grid">
+                <article class="target-card">
+                    <div class="target-topline">
+                        <h3>Цель T-204</h3>
+                        <span class="target-status">Сопровождение</span>
+                    </div>
+                    <p class="target-coordinate">Координаты: 55.7522° N, 37.6156° E</p>
+                    <p>Сектор: A | Дальность: 42 км</p>
+                </article>
+                <article class="target-card target-card--priority">
+                    <div class="target-topline">
+                        <h3>Цель T-118</h3>
+                        <span class="target-status">Проверка</span>
+                    </div>
+                    <p class="target-coordinate">Координаты: 55.7810° N, 37.6401° E</p>
+                    <p>Сектор: B | Дальность: 31 км</p>
+                </article>
+                <article class="target-card">
+                    <div class="target-topline">
+                        <h3>Цель T-309</h3>
+                        <span class="target-status">Сопровождение</span>
+                    </div>
+                    <p class="target-coordinate">Координаты: 55.7014° N, 37.5902° E</p>
+                    <p>Сектор: C | Дальность: 58 км</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="panel-section" id="interference">
+            <div class="section-heading">
+                <h2 class="panel-heading">Помеховая обстановка</h2>
+                <span class="section-tag section-tag--warning">Есть отклонения</span>
+            </div>
+            <p class="interference-summary">В секторе B зарегистрирован повышенный уровень фонового сигнала.</p>
+            <div class="interference-meter">
+                <div class="interference-meter__fill"></div>
+            </div>
+            <p class="meter-caption">Условный уровень помех: 68 %</p>
+        </section>
+
+        <section class="panel-section" id="event-log">
+            <h2 class="panel-heading">Журнал событий</h2>
+            <ul class="event-list">
+                <li><time>14:31:08</time> - Цель T-204 обновила координаты.</li>
+                <li class="event-list__warning"><time>14:29:44</time> - Сектор B: превышен порог помех.</li>
+                <li><time>14:27:12</time> - Цель T-309 взята на сопровождение.</li>
+            </ul>
+        </section>
+
+        <section class="panel-section operator-note">
+            <h2 class="panel-heading">Примечание оператора</h2>
+            <p>Все данные на странице являются демонстрационными и предназначены для изучения HTML и CSS.</p>
+        </section>
+    </main>
+
+    <footer class="radar-footer">
+        <p>Учебный интерфейс РЛС - вариант 14</p>
+    </footer>
+</body>
+</html>

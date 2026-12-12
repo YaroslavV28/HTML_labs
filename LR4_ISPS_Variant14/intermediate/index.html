@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цифровой двойник - мониторинг</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Внутренний CSS: стиль блока состояния цифрового двойника -->
+    <style>
+        .sync-message {
+            color: rgb(30, 104, 75);
+            font-style: italic;
+            letter-spacing: 0.3px;
+        }
+    </style>
+</head>
+<body>
+    <header class="top-panel">
+        <div>
+            <p class="eyebrow">Система мониторинга</p>
+            <h1 id="page-title">Цифровой двойник объекта</h1>
+            <p class="subtitle">Компоненты, связи, состояния и отклонения</p>
+        </div>
+        <p class="update-label" style="color: #ffffff;">Последняя синхронизация: 14:32:08</p>
+    </header>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <h2>Разделы</h2>
+            <ul class="side-menu">
+                <li><a href="#overview">Обзор</a></li>
+                <li><a href="#components">Компоненты</a></li>
+                <li><a href="#links">Связи</a></li>
+                <li><a href="#deviations">Отклонения</a></li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-content">
+            <section id="overview" class="content-section">
+                <h2>Состояние модели</h2>
+                <div class="metric-grid">
+                    <article class="metric-card">
+                        <p class="metric-label">Компоненты</p>
+                        <p class="metric-value">24</p>
+                        <p class="metric-note">Все узлы учтены</p>
+                    </article>
+                    <article class="metric-card metric-card--good">
+                        <p class="metric-label">В норме</p>
+                        <p class="metric-value">21</p>
+                        <p class="metric-note">87,5 % системы</p>
+                    </article>
+                    <article class="metric-card metric-card--warning">
+                        <p class="metric-label">Отклонения</p>
+                        <p class="metric-value">3</p>
+                        <p class="metric-note">Требуют проверки</p>
+                    </article>
+                </div>
+                <p class="sync-message">Модель синхронизирована с последним учебным набором телеметрии.</p>
+            </section>
+
+            <section id="components" class="content-section">
+                <h2>Компоненты цифрового двойника</h2>
+                <div class="component-list">
+                    <article class="component-card">
+                        <div class="component-heading">
+                            <h3>Энергетический модуль</h3>
+                            <span class="status status--normal">Норма</span>
+                        </div>
+                        <div class="component-meta">
+                            <p>Идентификатор: <strong>ENG-01</strong></p>
+                            <p>Нагрузка: <strong>68 %</strong></p>
+                        </div>
+                    </article>
+                    <article class="component-card component-card--alert">
+                        <div class="component-heading">
+                            <h3>Система охлаждения</h3>
+                            <span class="status status--warning">Отклонение</span>
+                        </div>
+                        <div class="component-meta">
+                            <p>Идентификатор: <strong>CLM-02</strong></p>
+                            <p>Температура: <strong>34,8 °C</strong></p>
+                        </div>
+                    </article>
+                    <article class="component-card">
+                        <div class="component-heading">
+                            <h3>Модуль связи</h3>
+                            <span class="status status--normal">Норма</span>
+                        </div>
+                        <div class="component-meta">
+                            <p>Идентификатор: <strong>COM-03</strong></p>
+                            <p>Задержка: <strong>12 мс</strong></p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="links" class="content-section">
+                <h2>Связи между компонентами</h2>
+                <ul class="connection-list">
+                    <li><strong>ENG-01</strong> обеспечивает питание модуля CLM-02.</li>
+                    <li><strong>COM-03</strong> передаёт телеметрию в центральную модель.</li>
+                    <li><strong>CLM-02</strong> передаёт данные температуры в блок диагностики.</li>
+                </ul>
+            </section>
+
+            <section id="deviations" class="content-section">
+                <h2>Журнал отклонений</h2>
+                <div class="deviation-entry">
+                    <p class="deviation-time">14:28:41 - CLM-02</p>
+                    <p>Температура выше контрольного значения. Требуется проверка охлаждения.</p>
+                </div>
+                <div class="deviation-entry">
+                    <p class="deviation-time">14:30:12 - ENG-04</p>
+                    <p>Зафиксировано кратковременное изменение нагрузки.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <p>Цифровой двойник - учебная модель, данные демонстрационные</p>
+    </footer>
+</body>
+</html>

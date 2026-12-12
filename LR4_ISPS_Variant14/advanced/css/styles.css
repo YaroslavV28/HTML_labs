@@ -1,0 +1,429 @@
+/* =========================================================
+   1. Базовые правила и универсальный селектор
+   ========================================================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    color: #e7eef6;
+    background-color: #101c2a;
+    line-height: 1.6;
+}
+
+/* Групповой селектор */
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.radar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    max-width: 1280px;
+    margin: 0 auto 16px;
+    padding: 25px 30px;
+    background-color: #1d3853;
+    border: 1px solid #385b7b;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    margin: 0 0 5px;
+    color: #9dbbd5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+#radar-title {
+    margin-bottom: 4px;
+    color: #ffffff;
+    font-size: 29px;
+    text-align: left;
+}
+
+.radar-subtitle {
+    margin: 0;
+    color: #c6d6e5;
+    font-style: italic;
+}
+
+.header-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #b7f0cc;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.live-indicator {
+    width: 10px;
+    height: 10px;
+    background-color: #3bd17d;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(59, 209, 125, 0.75);
+}
+
+/* Комбинированные селекторы nav a и ul > li */
+.radar-nav {
+    max-width: 1280px;
+    margin: 0 auto 18px;
+    padding: 12px 18px;
+    background-color: #1a2c40;
+    border-radius: 9px;
+}
+
+.radar-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.radar-nav ul > li {
+    padding: 7px 12px;
+}
+
+nav a {
+    color: #c8dff2;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Псевдокласс hover */
+.radar-nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Псевдоклассы first-child и nth-child */
+.radar-nav li:first-child {
+    background-color: rgba(63, 132, 190, 0.25);
+    border-radius: 6px;
+}
+
+.radar-nav li:nth-child(2) {
+    border-bottom: 2px solid #5ca4dc;
+}
+
+main#radar-panel {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.panel-section {
+    margin-bottom: 17px;
+    padding: 22px;
+    background-color: #192b3e;
+    border: 1px solid #304a63;
+    border-radius: 12px;
+}
+
+/* Повышенная специфичность переопределяет внутренний .panel-heading */
+#radar-panel .panel-section .panel-heading {
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0.3px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.section-tag {
+    padding: 5px 10px;
+    color: #b8dcf5;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: rgba(54, 117, 169, 0.25);
+    border: 1px solid rgba(111, 174, 222, 0.35);
+    border-radius: 20px;
+}
+
+.section-tag--warning {
+    color: #ffd2a8;
+    background-color: rgba(219, 120, 47, 0.18);
+}
+
+/* Сетка секторов */
+.sector-grid,
+.target-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.sector-card,
+.target-card {
+    padding: 16px;
+    background-color: #213951;
+    border: 1px solid #3b5b78;
+    border-radius: 9px;
+}
+
+.sector-card--attention,
+.target-card--priority {
+    background-color: rgba(174, 92, 40, 0.20);
+    border-color: #a96d45;
+}
+
+.sector-name {
+    margin: 0;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.sector-direction {
+    margin: 7px 0;
+    color: #afc5d8;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.sector-state {
+    margin: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.state--normal {
+    color: #79dfa4;
+}
+
+.state--attention {
+    color: #ffc18e;
+}
+
+/* Комбинированный селектор атрибута [type="text"] */
+input[type="text"] {
+    display: block;
+    min-width: 210px;
+    margin-top: 5px;
+    padding: 9px 11px;
+    color: #1b2b3a;
+    font: inherit;
+    background-color: #f4f8fb;
+    border: 1px solid #8da9c0;
+    border-radius: 6px;
+}
+
+/* Псевдокласс focus */
+input[type="text"]:focus {
+    outline: 3px solid rgba(76, 165, 230, 0.35);
+    border-color: #62b1eb;
+}
+
+.search-form label {
+    color: #b9cddd;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.target-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.target-card {
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.target-card:hover {
+    transform: translateY(-3px);
+    border-color: #73b5e5;
+}
+
+.target-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.target-topline h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.target-status {
+    color: #82e0aa;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Демонстрация специфичности: это правило сильнее .target-card .target-status */
+#radar-panel .target-card .target-status {
+    color: #9ce8bd;
+}
+
+.target-coordinate {
+    color: #c4d9e9;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+}
+
+.target-card p {
+    margin-bottom: 6px;
+}
+
+/* Псевдоэлементы before и after */
+.sector-card::before {
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin-bottom: 12px;
+    content: "";
+    background-color: #65a8d8;
+    border-radius: 3px;
+}
+
+.sector-card--attention::before {
+    background-color: #f0a15e;
+}
+
+.section-tag::after {
+    margin-left: 5px;
+    content: "•";
+    color: currentColor;
+}
+
+/* Визуализация помех */
+.interference-summary {
+    color: #ffe4be;
+    font-size: 15px;
+}
+
+.interference-meter {
+    height: 12px;
+    overflow: hidden;
+    background-color: #344b60;
+    border-radius: 20px;
+}
+
+.interference-meter__fill {
+    width: 68%;
+    height: 100%;
+    background-color: #e58b48;
+    border-radius: inherit;
+}
+
+.meter-caption {
+    color: #c0d0de;
+    font-size: 12px;
+    text-align: right;
+}
+
+/* Журнал событий и псевдоклассы */
+.event-list {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.event-list > li {
+    margin: 10px 0;
+    color: #d5e1eb;
+}
+
+.event-list > li:first-child {
+    font-weight: 700;
+}
+
+.event-list > li:nth-child(2) {
+    color: #ff9a8f;
+}
+
+.event-list__warning {
+    color: orange;
+    text-decoration: underline;
+}
+
+.event-list time {
+    color: #8fb8d8;
+    font-family: Consolas, monospace;
+}
+
+/* Псевдоэлементы first-line и first-letter */
+.operator-note p::first-line {
+    color: #c4dff4;
+    font-weight: 600;
+}
+
+.operator-note p::first-letter {
+    color: #7fc4f2;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Псевдоэлемент before для заметки оператора */
+.operator-note h2::before {
+    margin-right: 8px;
+    content: "▸";
+    color: #78b9e8;
+}
+
+.radar-footer {
+    max-width: 1280px;
+    margin: 20px auto 0;
+    padding: 14px;
+    color: #c9d8e6;
+    text-align: center;
+    background-color: #1a2c40;
+    border-radius: 9px;
+}
+
+@media (max-width: 850px) {
+    body {
+        padding: 12px;
+    }
+
+    .radar-header,
+    .section-heading {
+        display: block;
+    }
+
+    .header-status {
+        margin-top: 12px;
+    }
+
+    .sector-grid,
+    .target-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-form {
+        margin-bottom: 14px;
+    }
+}
+
+@media (max-width: 520px) {
+    .sector-grid,
+    .target-grid {
+        grid-template-columns: 1fr;
+    }
+
+    input[type="text"] {
+        width: 100%;
+    }
+}

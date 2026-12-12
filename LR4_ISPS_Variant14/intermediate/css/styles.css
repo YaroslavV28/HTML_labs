@@ -1,0 +1,269 @@
+/* 1. Универсальный селектор и базовая типографика */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+    color: #26384a;
+    background-color: rgb(239, 244, 249);
+    line-height: 1.65;
+}
+
+/* 2. Групповой селектор */
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    color: #234f78;
+}
+
+.top-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    max-width: 1250px;
+    margin: 0 auto 20px;
+    padding: 24px 28px;
+    color: #ffffff;
+    background-color: #244f77;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    margin-bottom: 4px;
+    color: #c9dfef;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+#page-title {
+    margin-bottom: 4px;
+    color: #ffffff;
+    font-size: 28px;
+    text-align: left;
+}
+
+.subtitle {
+    margin: 0;
+    color: #e1edf6;
+}
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 20px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.sidebar {
+    padding: 20px;
+    background-color: #dce8f2;
+    border-radius: 10px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.side-menu {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.side-menu > li {
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.side-menu a {
+    color: #24577f;
+    text-decoration: none;
+}
+
+.dashboard-content {
+    min-width: 0;
+}
+
+.content-section {
+    margin-bottom: 18px;
+    padding: 22px;
+    background-color: #ffffff;
+    border: 1px solid #d7e1e9;
+    border-radius: 12px;
+}
+
+.content-section h2 {
+    margin-bottom: 16px;
+    font-size: 21px;
+    text-transform: capitalize;
+}
+
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.metric-card {
+    padding: 16px;
+    background-color: #edf3f8;
+    border-left: 4px solid #4d83b1;
+    border-radius: 8px;
+}
+
+.metric-card--good {
+    border-left-color: green;
+}
+
+.metric-card--warning {
+    background-color: rgb(255, 242, 222);
+    border-left-color: orange;
+}
+
+.metric-label {
+    margin: 0;
+    color: #657587;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.metric-value {
+    margin: 4px 0;
+    color: #214f79;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.metric-note {
+    margin: 0;
+    color: #657587;
+    font-style: italic;
+}
+
+.component-list {
+    display: grid;
+    gap: 12px;
+}
+
+.component-card {
+    padding: 16px;
+    border: 1px solid #d7e1e9;
+    border-radius: 9px;
+}
+
+.component-card--alert {
+    background-color: rgb(255, 246, 232);
+}
+
+.component-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.component-heading h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.component-card .component-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 10px;
+    color: rgb(82, 98, 115);
+    font-size: 14px;
+}
+
+.component-meta p {
+    margin: 0;
+}
+
+.status {
+    padding: 4px 9px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 20px;
+}
+
+.status--normal {
+    color: green;
+    background-color: #e5f4e9;
+}
+
+.status--warning {
+    color: red;
+    background-color: #ffe8e5;
+}
+
+.connection-list {
+    padding-left: 22px;
+}
+
+.connection-list > li {
+    margin: 9px 0;
+    letter-spacing: 0.15px;
+}
+
+.deviation-entry {
+    margin: 10px 0;
+    padding: 13px 15px;
+    background-color: #f4f7fa;
+    border-left: 3px solid #7d9bb5;
+}
+
+.deviation-entry p {
+    margin: 3px 0;
+}
+
+.deviation-time {
+    color: #315e83;
+    font-weight: 700;
+}
+
+.page-footer {
+    max-width: 1250px;
+    margin: 20px auto 0;
+    padding: 14px;
+    color: #ffffff;
+    text-align: center;
+    background-color: #244f77;
+    border-radius: 10px;
+}
+
+@media (max-width: 760px) {
+    body {
+        padding: 12px;
+    }
+
+    .top-panel {
+        display: block;
+    }
+
+    .update-label {
+        margin-top: 12px;
+    }
+
+    .dashboard-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .metric-grid {
+        grid-template-columns: 1fr;
+    }
+}

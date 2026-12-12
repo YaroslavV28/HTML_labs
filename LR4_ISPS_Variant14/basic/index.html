@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ по эксплуатации РЭС</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Внутренний CSS: локальное оформление информационного примечания -->
+    <style>
+        .maintenance-note {
+            border-left: 4px solid #2878b8;
+            background-color: rgb(235, 244, 251);
+            padding: 12px 16px;
+        }
+    </style>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Справочный раздел</p>
+        <h1 id="main-title">FAQ по эксплуатации РЭС</h1>
+        <p class="header-description">Ответы на частые вопросы по работе радиоэлектронных средств</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Навигация по категориям">
+        <a href="#equipment">Оборудование</a>
+        <a href="#connection">Связь</a>
+        <a href="#safety">Безопасность</a>
+    </nav>
+
+    <main>
+        <section class="faq-section" id="equipment">
+            <h2>Оборудование</h2>
+            <article class="faq-card">
+                <h3>Как проверить состояние устройства?</h3>
+                <p>Откройте карточку устройства и проверьте его текущий статус, время последнего обслуживания и диагностические сообщения.</p>
+            </article>
+            <article class="faq-card">
+                <h3>Что делать при перегреве?</h3>
+                <p>Проверьте показания датчика температуры, вентиляцию и журнал событий. При превышении допустимого порога сообщите ответственному специалисту.</p>
+            </article>
+        </section>
+
+        <section class="faq-section" id="connection">
+            <h2>Связь</h2>
+            <article class="faq-card">
+                <h3>Почему отсутствует соединение?</h3>
+                <p>Проверьте питание узла, состояние кабеля, сетевые параметры и доступность соседнего оборудования.</p>
+            </article>
+            <article class="faq-card">
+                <h3>Где посмотреть качество канала?</h3>
+                <p>Откройте раздел мониторинга каналов и сравните уровень сигнала, задержку и количество потерянных пакетов.</p>
+            </article>
+        </section>
+
+        <section class="faq-section" id="safety">
+            <h2>Безопасность</h2>
+            <article class="faq-card faq-card--warning">
+                <h3>Как действовать при аварийном сообщении?</h3>
+                <p>Не игнорируйте предупреждение. Зафиксируйте код события, время появления и затронутое устройство, затем действуйте по регламенту.</p>
+            </article>
+            <article class="faq-card">
+                <h3>Как сообщить об обнаруженной неисправности?</h3>
+                <p>Передайте диспетчеру идентификатор устройства, описание симптома и данные из журнала событий.</p>
+            </article>
+        </section>
+
+        <p class="maintenance-note">Перед выполнением технических работ ознакомьтесь с инструкцией и действующим регламентом эксплуатации.</p>
+        <p style="color: green; text-decoration: underline;">Информация на странице приведена для учебной демонстрации.</p>
+    </main>
+
+    <footer class="page-footer">
+        <p>Учебная справочная страница - вариант 14</p>
+    </footer>
+</body>
+</html>
