@@ -1,73 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Группа</title>
+    <meta name="description" content="Личный сайт Ярослава — учебный проект по frontend-разработке.">
+    <title>Группа — Личный сайт Ярослава</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
     <header>
-        <nav>
-            <p><i>Меню:</i></p>
-            <ol>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="about.html">Обо мне</a></li>
-                <li><a href="friends.html">Друзья</a></li>
-                <li><a href="hobbies.html">Увлечения</a></li>
-                <li><a href="group.html">Группа</a></li>
-            </ol>
-        </nav>
+        <h1>Личный сайт Ярослава</h1>
+        <p>Учёба · программирование · увлечения</p>
     </header>
-
+    <nav aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="friends.html">Друзья</a>
+        <a href="hobbies.html">Увлечения</a>
+        <a href="group.html">Группа</a>
+        <a href="sps.html">СПС</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
     <main>
-        <article>
-            <h2>Моя группа</h2>
 
-            <p>
-                Я учусь в группе <b>ПИЖ-б-о-26-2</b>
-                в Северо-Кавказском федеральном университете,
-                направление — программная инженерия.
-            </p>
+        <h2>Моя группа</h2>
+        <p>Я учусь в группе <strong>ПИЖ-б-о-26-2</strong> в Северо-Кавказском федеральном университете, направление — программная инженерия.</p>
+        <img class="group-photo" src="IT.jpg" alt="Иллюстрация к направлению информационных технологий">
+        <p>Мы вместе учимся, выполняем лабораторные работы и готовимся к экзаменам.</p>
 
-            <figure>
-                <img
-                    src="IT.jpg"
-                    alt="Эмблема группы ПИЖ-б-о-26-2"
-                    width="350"
-                >
-                <figcaption>
-                    Наша группа ПИЖ-б-о-26-2
-                </figcaption>
-            </figure>
-
-            <p>
-                Мы дружная группа, вместе учимся,
-                делаем лабораторные работы и готовимся к экзаменам.
-                У нас много интересных предметов —
-                программирование, математический анализ
-                и веб-разработка.
-            </p>
-        </article>
+        <h2>Что мы изучаем</h2>
+        <section class="cards">
+            <article><h3>Программирование</h3><p>Изучаем язык C++.</p></article>
+            <article><h3>Веб-разработка</h3><p>Осваиваем HTML, CSS и JavaScript.</p></article>
+            <article><h3>Математика</h3><p>Разбираем математический анализ.</p></article>
+            <article><h3>Git</h3><p>Работаем с системой контроля версий.</p></article>
+        </section>
 
         <section>
-            <h3>Чем мы занимаемся</h3>
-
-            <ul>
-                <li>Изучаем программирование на C++</li>
-                <li>Осваиваем веб-разработку и frontend</li>
-                <li>Разбираем математический анализ</li>
-                <li>Работаем с системой контроля версий Git</li>
-            </ul>
+            <h2>Расписание занятий</h2>
+            <p class="note">Пример учебного расписания для демонстрации объединения ячеек; перед использованием замените его на фактическое расписание группы.</p>
+            <div class="table-wrap">
+                <table>
+                    <caption>Пример расписания группы ПИЖ-б-о-26-2</caption>
+                    <thead>
+                        <tr><th scope="col">День</th><th scope="col">Время</th><th scope="col">Предмет</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="rowgroup" rowspan="2">Понедельник</th><td>09:00–10:30</td><td>Программирование</td></tr>
+                        <tr><td>10:40–12:10</td><td>Математический анализ</td></tr>
+                        <tr><th scope="row">Вторник</th><td>09:00–10:30</td><td>Веб-разработка</td></tr>
+                        <tr><th scope="row">Среда</th><td>10:40–12:10</td><td>Линейная алгебра</td></tr>
+                        <tr><th scope="row">Четверг</th><td>09:00–10:30</td><td>Архитектура компьютера</td></tr>
+                        <tr><th scope="row">Пятница</th><td>12:20–13:50</td><td>Английский язык</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><td colspan="2">Количество учебных занятий в примере</td><td>6</td></tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
-    </main>
 
+    </main>
+    <aside class="sidebar-one">
+        <h3>Университет</h3>
+        <p>Северо-Кавказский федеральный университет.</p>
+    </aside>
+    <aside class="sidebar-two">
+        <h3>Группа</h3>
+        <p>ПИЖ-б-о-26-2.</p>
+    </aside>
     <footer>
         <p>© 2026 Ярослав. Личный сайт.</p>
     </footer>
 </body>
-
 </html>

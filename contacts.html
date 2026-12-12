@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Личный сайт Ярослава — учебный проект по frontend-разработке.">
+    <title>Контакты — Личный сайт Ярослава</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Личный сайт Ярослава</h1>
+        <p>Учёба · программирование · увлечения</p>
+    </header>
+    <nav aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="friends.html">Друзья</a>
+        <a href="hobbies.html">Увлечения</a>
+        <a href="group.html">Группа</a>
+        <a href="sps.html">СПС</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+    <main>
+
+        <h2>Контакты</h2>
+        <p>Используйте форму ниже, чтобы отправить сообщение. Все поля со звёздочкой обязательны.</p>
+        <section class="form-section">
+            <form action="#" method="post" class="site-form">
+                <fieldset>
+                    <legend>Обратная связь</legend>
+                    <div class="form-field">
+                        <label for="contact-name">Ваше имя *</label>
+                        <input type="text" id="contact-name" name="name" minlength="2" maxlength="50" autocomplete="name" placeholder="Введите имя" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-email">Электронная почта *</label>
+                        <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-subject">Тема сообщения *</label>
+                        <select id="contact-subject" name="subject" required>
+                            <option value="">Выберите тему</option>
+                            <option value="question">Вопрос</option>
+                            <option value="suggestion">Предложение</option>
+                            <option value="feedback">Отзыв о сайте</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-message">Текст сообщения *</label>
+                        <textarea id="contact-message" name="message" rows="5" minlength="10" maxlength="1000" placeholder="Напишите сообщение (не менее 10 символов)" required></textarea>
+                    </div>
+                    <label class="check-line"><input type="checkbox" name="consent" value="yes" required> Я согласен(на) на обработку введённых данных в рамках учебной демонстрации.</label>
+                    <button type="submit">Отправить сообщение</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+    <aside class="sidebar-one">
+        <h3>Обратная связь</h3>
+        <p>Форма предназначена для учебной демонстрации HTML5.</p>
+    </aside>
+    <aside class="sidebar-two">
+        <h3>Связь</h3>
+        <p><a href="https://github.com/YaroslavV28">GitHub</a></p>
+    </aside>
+    <footer>
+        <p>© 2026 Ярослав. Личный сайт.</p>
+    </footer>
+</body>
+</html>

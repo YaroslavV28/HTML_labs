@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Личный сайт Ярослава — учебный проект по frontend-разработке.">
+    <title>Сложная программная система — Личный сайт Ярослава</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Личный сайт Ярослава</h1>
+        <p>Учёба · программирование · увлечения</p>
+    </header>
+    <nav aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="about.html">Обо мне</a>
+        <a href="friends.html">Друзья</a>
+        <a href="hobbies.html">Увлечения</a>
+        <a href="group.html">Группа</a>
+        <a href="sps.html">СПС</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+    <main>
+
+        <h2>Сложная программная система</h2>
+        <p class="lead">Объект рассмотрения — учебная модель интернет-магазина. Система позволяет просматривать каталог, добавлять товары в корзину, оформлять заказы и хранить сведения о пользователях.</p>
+
+        <section>
+            <h2>Архитектурные слои</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Распределение ответственности по слоям</caption>
+                    <thead><tr><th scope="col">Слой</th><th scope="col">Назначение</th><th scope="col">Основные технологии</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Представления</th><td>Отображение каталога и форм заказа</td><td>HTML, CSS, JavaScript</td></tr>
+                        <tr><th scope="row">Прикладная логика</th><td>Обработка корзины и заказов</td><td>Node.js</td></tr>
+                        <tr><th scope="row">Хранение данных</th><td>Хранение товаров, пользователей и заказов</td><td>PostgreSQL</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Матрица интерфейсов</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Взаимодействие компонентов интернет-магазина</caption>
+                    <thead><tr><th scope="col">Компонент</th><th scope="col">Каталог</th><th scope="col">Корзина</th><th scope="col">Заказы</th><th scope="col">База данных</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Веб-интерфейс</th><td>Чтение</td><td>Изменение</td><td>Создание</td><td>Через API</td></tr>
+                        <tr><th scope="row">Сервис заказов</th><td>Чтение</td><td>Чтение</td><td>Обработка</td><td>Чтение / запись</td></tr>
+                        <tr><th scope="row">Сервис учётных записей</th><td>—</td><td>—</td><td>Проверка пользователя</td><td>Чтение / запись</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Реестр компонентов</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Компоненты системы, сгруппированные по подсистемам</caption>
+                    <thead><tr><th scope="col">Подсистема</th><th scope="col">Компонент</th><th scope="col">Функция</th><th scope="col">Состояние</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="rowgroup" rowspan="2">Торговый контур</th><td>Каталог</td><td>Вывод товаров и категорий</td><td><span class="status status-normal">Активен</span></td></tr>
+                        <tr><td>Корзина</td><td>Хранение выбранных товаров</td><td><span class="status status-normal">Активен</span></td></tr>
+                        <tr><th scope="rowgroup" rowspan="2">Контур заказов</th><td>Оформление заказа</td><td>Создание заказа</td><td><span class="status status-normal">Активен</span></td></tr>
+                        <tr><td>Оплата</td><td>Интеграция платёжного сервиса (макет)</td><td><span class="status status-warning">Ожидает</span></td></tr>
+                        <tr><th scope="row">Хранение</th><td colspan="2">База данных PostgreSQL</td><td><span class="status status-normal">Активна</span></td></tr>
+                    </tbody>
+                    <tfoot><tr><td colspan="3">Всего компонентов в реестре</td><td>5</td></tr></tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Форма конфигурирования компонента</h2>
+            <p>Учебная форма задаёт параметры компонента. Отправка демонстрационная: серверная обработка в проект не подключена.</p>
+            <form action="#" method="post" class="site-form">
+                <fieldset>
+                    <legend>Основные параметры</legend>
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="component-name">Название компонента</label>
+                            <input type="text" id="component-name" name="component_name" minlength="2" maxlength="40" placeholder="Например, catalog-service" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="component-type">Тип компонента</label>
+                            <select id="component-type" name="component_type" required>
+                                <option value="">Выберите тип</option>
+                                <option value="frontend">Пользовательский интерфейс</option>
+                                <option value="service">Сервис</option>
+                                <option value="database">База данных</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="component-layer">Архитектурный слой</label>
+                            <select id="component-layer" name="layer" required>
+                                <option value="presentation">Представления</option>
+                                <option value="business">Прикладная логика</option>
+                                <option value="data">Хранение данных</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="poll-interval">Период опроса (мс)</label>
+                            <input type="number" id="poll-interval" name="poll_interval" min="100" max="60000" step="100" value="1000" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="threshold">Порог предупреждения (%)</label>
+                            <input type="number" id="threshold" name="threshold" min="1" max="100" step="0.1" value="80" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="environment">Среда</label>
+                            <select id="environment" name="environment">
+                                <option value="test">Тестовая</option>
+                                <option value="stage">Предпродуктивная</option>
+                                <option value="prod">Продуктивная</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Режим работы</legend>
+                    <div class="choice-list">
+                        <label><input type="radio" name="mode" value="normal" checked> Нормальный</label>
+                        <label><input type="radio" name="mode" value="debug"> Отладочный</label>
+                        <label><input type="radio" name="mode" value="test"> Тестовый</label>
+                    </div>
+                    <label class="check-line"><input type="checkbox" name="logging" value="yes" checked> Включить журналирование</label>
+                </fieldset>
+                <div class="form-field">
+                    <label for="component-comment">Комментарий</label>
+                    <textarea id="component-comment" name="comment" rows="4" maxlength="500" placeholder="Дополнительные сведения о конфигурации"></textarea>
+                </div>
+                <div class="form-field">
+                    <label for="component-id">Идентификатор (только для чтения)</label>
+                    <input type="text" id="component-id" value="CMP-001" disabled>
+                </div>
+                <button type="submit">Применить настройки</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Панель мониторинга телеметрии</h2>
+            <p class="note">Демонстрационные значения телеметрии, не полученные от реального сервера.</p>
+            <div class="table-wrap">
+                <table class="telemetry-table">
+                    <caption>Последние события мониторинга</caption>
+                    <thead><tr><th scope="col">Время</th><th scope="col">Датчик</th><th scope="col">Значение</th><th scope="col">Ед. изм.</th><th scope="col">Статус</th></tr></thead>
+                    <tbody>
+                        <tr><td>10:00:01</td><td>Температура</td><td>45.2</td><td>°C</td><td><span class="status status-normal">Норма</span></td></tr>
+                        <tr><td>10:00:02</td><td>Давление</td><td>101.3</td><td>кПа</td><td><span class="status status-normal">Норма</span></td></tr>
+                        <tr><td>10:00:03</td><td>Напряжение</td><td>3.28</td><td>В</td><td><span class="status status-normal">Норма</span></td></tr>
+                        <tr class="row-alarm"><td>10:00:04</td><td>Температура</td><td>87.5</td><td>°C</td><td><span class="status status-alarm">Тревога</span></td></tr>
+                        <tr><td>10:00:05</td><td>Вибрация</td><td>0.02</td><td>g</td><td><span class="status status-normal">Норма</span></td></tr>
+                    </tbody>
+                    <tfoot><tr><td colspan="4">Количество событий</td><td>5</td></tr></tfoot>
+                </table>
+            </div>
+        </section>
+
+    </main>
+    <aside class="sidebar-one">
+        <h3>Компоненты</h3>
+        <p>Каталог, корзина, заказы и база данных.</p>
+    </aside>
+    <aside class="sidebar-two">
+        <h3>Назначение</h3>
+        <p>Удобная покупка товаров через интернет.</p>
+    </aside>
+    <footer>
+        <p>© 2026 Ярослав. Личный сайт.</p>
+    </footer>
+</body>
+</html>
