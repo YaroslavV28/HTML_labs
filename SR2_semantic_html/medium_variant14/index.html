@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель бронирования переговорных и офисных зон</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <h1>Панель бронирования переговорных и офисных зон</h1>
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="#floor1">Первый этаж</a></li>
+                <li><a href="#floor2">Второй этаж</a></li>
+                <li><a href="#rules">Правила</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="layout">
+        <main>
+            <section id="floor1">
+                <h2>Первый этаж</h2>
+                <div class="cards">
+                    <article><h3>Переговорная 101</h3><p>6 мест, экран</p><p class="status free">Свободна</p></article>
+                    <article><h3>Переговорная 102</h3><p>10 мест, проектор</p><p class="status busy">Занята до 15:00</p></article>
+                </div>
+            </section>
+            <section id="floor2">
+                <h2>Второй этаж</h2>
+                <div class="cards">
+                    <article><h3>Офисная зона 201</h3><p>8 рабочих мест</p><p class="status reserved">Забронирована</p></article>
+                    <article><h3>Переговорная 202</h3><p>4 места, доска</p><p class="status free">Свободна</p></article>
+                </div>
+            </section>
+        </main>
+        <aside id="rules">
+            <h2>Правила бронирования</h2>
+            <ul><li>Проверяйте статус помещения.</li><li>Учитывайте количество мест.</li><li>Освобождайте комнату вовремя.</li></ul>
+            <h3>Обозначения</h3>
+            <p><span class="status free">Свободна</span></p><p><span class="status busy">Занята</span></p><p><span class="status reserved">Забронирована</span></p>
+        </aside>
+    </div>
+    <footer>
+        <p>Самостоятельная работа №2. Сафонов Ярослав Витальевич, ПИЖ-б-о-26-2.</p>
+        <p><a href="../index.html">Все задания</a></p>
+    </footer>
+</body>
+</html>
