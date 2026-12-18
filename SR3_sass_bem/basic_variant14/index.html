@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Панель управления производственной линией</title>
+    <link rel="stylesheet" href="../preview/basic.css" data-preview />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="navbar">
+        <div><h1>Панель управления производственной линией</h1><p>Вариант №14 · Базовый уровень · учебный макет</p></div>
+        <nav class="navbar__nav" aria-label="Навигация"><a class="navbar__link navbar__link--active" href="../index.html">Все задания</a><a class="navbar__link" href="#stages">Этапы</a>
+<a class="navbar__link" href="#sensors">Датчики и брак</a>
+<a class="navbar__link" href="#events">Журнал</a>
+</nav>
+      </header>
+      <main class="shell__body">
+
+        <section class="panel" id="stages">
+  <h2>Этапы производства</h2>
+  <div class="panel__grid">
+<article class="card card--normal">
+  <h3 class="card__title">Подготовка</h3>
+  <p class="card__value">Готово</p>
+  <p class="card__note">Этап 1</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--normal">
+  <h3 class="card__title">Сборка</h3>
+  <p class="card__value">В работе</p>
+  <p class="card__note">Этап 2</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--warning">
+  <h3 class="card__title">Контроль качества</h3>
+  <p class="card__value">Проверка</p>
+  <p class="card__note">Этап 3</p>
+  <span class="badge badge--warning">Внимание</span>
+</article>
+  </div>
+</section><section class="panel" id="sensors">
+  <h2>Датчики и брак</h2>
+  <div class="panel__grid">
+<article class="card card--normal">
+  <h3 class="card__title">Датчик температуры</h3>
+  <p class="card__value">42 °C</p>
+  <p class="card__note">Условное значение</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--normal">
+  <h3 class="card__title">Датчик вибрации</h3>
+  <p class="card__value">Норма</p>
+  <p class="card__note">Условное значение</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--alarm">
+  <h3 class="card__title">Брак</h3>
+  <p class="card__value">3 из 120</p>
+  <p class="card__note">Демонстрационная партия</p>
+  <span class="badge badge--alarm">Отклонение</span>
+</article>
+  </div>
+</section><section class="panel" id="events">
+  <h2>Последнее событие</h2>
+<ul class="event-log">
+  <li class="event-log__item">10:15 — Сформирована учебная сводка</li>
+</ul>
+</section>
+
+      </main>
+      <footer class="shell__footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+    </div>
+    <!-- vite-entry:../src/basic.js -->
+  </body>
+</html>

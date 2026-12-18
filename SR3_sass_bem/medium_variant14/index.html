@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Интерфейс оператора системы наведения</title>
+    <link rel="stylesheet" href="../preview/medium.css" data-preview />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="navbar">
+        <div><h1>Интерфейс оператора системы наведения</h1><p>Вариант №14 · Средний уровень · статический учебный макет</p></div>
+        <nav class="navbar__nav" aria-label="Навигация"><a class="navbar__link navbar__link--active" href="../index.html">Все задания</a><a class="navbar__link" href="#modes">Режимы</a>
+<a class="navbar__link" href="#capture">Захват</a>
+<a class="navbar__link" href="#tracking">Сопровождение</a>
+<a class="navbar__link" href="#events">Журнал</a>
+</nav>
+      </header>
+      <main class="shell__body">
+        <div class="dashboard">
+        <section class="panel dashboard__wide" id="modes">
+  <h2>Режимы интерфейса</h2>
+  <div class="panel__grid">
+<article class="card card--normal card--expanded">
+  <h3 class="card__title">Режим A</h3>
+  <p class="card__value">Демо</p>
+  <p class="card__note">Отображение условной записи</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--compact">
+  <h3 class="card__title">Режим B</h3>
+  <p class="card__value">Ожидание</p>
+  <p class="card__note">Нет подключения</p>
+  <span class="badge badge--idle">Ожидание</span>
+</article>
+<article class="card card--warning">
+  <h3 class="card__title">Режим C</h3>
+  <p class="card__value">Проверка</p>
+  <p class="card__note">Учебное состояние</p>
+  <span class="badge badge--warning">Внимание</span>
+</article>
+  </div>
+</section><section class="panel" id="capture">
+  <h2>Захват (макет)</h2>
+  <div class="panel__grid">
+<article class="card card--normal">
+  <h3 class="card__title">Карточка A</h3>
+  <p class="card__value">Условная</p>
+  <p class="card__note">Демонстрационная запись</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--alarm">
+  <h3 class="card__title">Карточка B</h3>
+  <p class="card__value">Недоступно</p>
+  <p class="card__note">Статический пример</p>
+  <span class="badge badge--alarm">Ошибка</span>
+</article>
+  </div>
+</section><section class="panel" id="tracking">
+  <h2>Сопровождение (макет)</h2>
+  <div class="panel__grid">
+<article class="card card--compact">
+  <h3 class="card__title">Запись C</h3>
+  <p class="card__value">Ожидание</p>
+  <p class="card__note">Без связи с оборудованием</p>
+  <span class="badge badge--idle">Ожидание</span>
+</article>
+  </div>
+</section><section class="panel dashboard__wide" id="events">
+  <h2>Журнал</h2>
+<ul class="event-log">
+  <li class="event-log__item">10:12 — Открыт учебный макет</li>
+  <li class="event-log__item">10:15 — Показаны условные состояния</li>
+</ul>
+</section>
+        </div>
+      </main>
+      <footer class="shell__footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+    </div>
+    <!-- vite-entry:../src/medium.js -->
+  </body>
+</html>
