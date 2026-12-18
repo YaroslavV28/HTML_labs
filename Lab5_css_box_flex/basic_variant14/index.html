@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель исполнительных механизмов</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <main class="basic-page">
+        <header class="topbar">
+            <div>
+                <h1>Панель исполнительных механизмов</h1>
+                <p class="muted">Вариант №14 · Базовый уровень</p>
+            </div>
+            <a href="../index.html">Все задания</a>
+        </header>
+        <section class="panel" id="summary">
+            <h2>Сводка</h2>
+<p>Всего устройств: 4 · В работе: 2 · Остановлено: 1 · Обслуживание: 1</p>
+        </section>
+        <section class="panel" id="devices">
+            <h2>Устройства</h2>
+            <div class="cards">
+            <article class="card card--ok">
+                <h3 class="card__title">Электропривод A-01</h3>
+                <p class="card__value">В работе</p>
+                <p>Режим: автоматический</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            <article class="card card--ok">
+                <h3 class="card__title">Насос P-02</h3>
+                <p class="card__value">В работе</p>
+                <p>Режим: автоматический</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            <article class="card card--idle">
+                <h3 class="card__title">Клапан V-03</h3>
+                <p class="card__value">Остановлен</p>
+                <p>Режим: ожидание</p>
+                <span class="status status--idle">Остановлен</span>
+            </article>
+            <article class="card card--warning">
+                <h3 class="card__title">Вентилятор F-04</h3>
+                <p class="card__value">Обслуживание</p>
+                <p>Плановая проверка</p>
+                <span class="status status--warning">Внимание</span>
+            </article>
+            </div>
+        </section>
+        <section class="panel" id="events">
+            <h2>Последнее событие</h2>
+<p>10:15 — Обновлены демонстрационные состояния устройств.</p>
+        </section>
+        <section class="panel" id="box">
+            <h2>Блочная модель CSS</h2>
+            <p class="muted">Одинаковые width: 220px, height: 48px, padding: 12px и border: 2px. Различается только box-sizing.</p>
+            <div class="box-demo">
+                <div class="box-demo__item box-demo__item--content">content-box · 248 px</div>
+                <div class="box-demo__item">border-box · 220 px</div>
+            </div>
+        </section>
+        <footer class="footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+    </main>
+</body>
+</html>

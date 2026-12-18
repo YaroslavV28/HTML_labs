@@ -1,0 +1,494 @@
+/* --- Блочная модель и общие стили --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #233748;
+    background-color: #edf2f6;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1 {
+    font-size: 26px;
+    line-height: 1.25;
+}
+
+h2 {
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 15px;
+}
+
+a {
+    color: #245c85;
+}
+
+.muted {
+    color: #526676;
+}
+
+/* --- Каркас страницы и навигация --- */
+.dashboard {
+    display: flex;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.dashboard__sidebar {
+    display: flex;
+    flex: 0 0 240px;
+    flex-direction: column;
+    align-self: stretch;
+    gap: 20px;
+    padding: 24px 16px;
+    color: #fff;
+    background-color: #233e55;
+}
+
+.dashboard__logo {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav__link {
+    display: block;
+    padding: 9px 12px;
+    border-left: 3px solid transparent;
+    color: #eaf3fa;
+    background-color: #304e65;
+    text-decoration: none;
+}
+
+.nav__link:hover,
+.nav__link:focus-visible {
+    border-left-color: #67d4be;
+    background-color: #3a5b74;
+}
+
+.nav__link--home {
+    margin-top: 12px;
+}
+
+.dashboard__note {
+    margin-top: auto;
+    color: #c4d7e4;
+}
+
+.dashboard__main,
+.basic-page {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 100vh;
+    gap: 16px;
+    padding: 20px;
+}
+
+.basic-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Заголовок и панели --- */
+.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 20px;
+    border: 1px solid #d5dee6;
+    border-radius: 6px;
+    background-color: #fff;
+}
+
+.topbar__status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.topbar__status time {
+    font-family: Consolas, monospace;
+}
+
+.panel {
+    display: block;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid #d5dee6;
+    border-radius: 6px;
+    background-color: #fff;
+}
+
+#events {
+    flex: 1;
+}
+
+/* --- Карточки: перенос, распределение пространства и статус --- */
+.cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: stretch;
+    align-content: flex-start;
+    gap: 12px;
+}
+
+.card {
+    display: flex;
+    flex: 1 1 200px;
+    flex-direction: column;
+    min-width: 0;
+    gap: 8px;
+    padding: 14px;
+    border: 1px solid #d5dee6;
+    border-top: 4px solid #31846c;
+    border-radius: 4px;
+    background-color: #f9fbfc;
+}
+
+.basic-page .card {
+    flex: 1;
+    min-width: 170px;
+    max-width: 100%;
+}
+
+.card--warning {
+    order: -1;
+    border-top-color: #ca881e;
+}
+
+.card--idle {
+    border-top-color: #8293a2;
+}
+
+.card__value {
+    font-size: 24px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.status {
+    display: inline-block;
+    flex: 0 0 auto;
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status--ok {
+    color: #185741;
+    background-color: #dcefe5;
+}
+
+.status--warning {
+    color: #775017;
+    background-color: #fff0cb;
+}
+
+.status--idle {
+    color: #435668;
+    background-color: #e2e8ee;
+}
+
+.event-log {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.event-log li {
+    padding: 8px 12px;
+    border-left: 3px solid #9bb3c4;
+    background-color: #f1f5f8;
+}
+
+/* --- Демонстрация box-sizing --- */
+.box-demo,
+.demo-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.box-demo__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 48px;
+    margin: 4px 0;
+    padding: 12px;
+    border: 2px solid #2d729d;
+    background-color: #e3f0fa;
+}
+
+/* content-box: 220 + 2*12 + 2*2 = 248px; border-box: 220px. */
+.box-demo__item--content {
+    box-sizing: content-box;
+    border-color: #9c7228;
+    background-color: #fff2d6;
+}
+
+.demo-card {
+    flex: 1 1 300px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #d5dee6;
+    background-color: #f9fbfc;
+}
+
+/* --- Margin: 24px в обычном потоке, 24 + 16 = 40px во flex --- */
+.margin-demo {
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px dashed #9bb3c4;
+}
+
+.margin-demo p {
+    padding: 5px 8px;
+    background-color: #e3f0fa;
+}
+
+.margin-demo p:first-child {
+    margin-bottom: 24px;
+}
+
+.margin-demo p:last-child {
+    margin-top: 16px;
+}
+
+.margin-demo--flex {
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Overflow: ограничение длинного текста --- */
+.long-demo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    overflow: hidden;
+    border: 1px solid #9bb3c4;
+}
+
+.long-demo__text {
+    flex: 1;
+}
+
+.long-demo__text--fit {
+    min-width: 0;
+}
+
+.long-demo__label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* --- Продвинутый уровень: sticky, вложенность и порядок --- */
+.dashboard--advanced .dashboard__sidebar {
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    min-height: 100vh;
+    max-height: 100vh;
+    overflow: auto;
+}
+
+.workspace {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 16px;
+}
+
+.workspace > .panel {
+    flex: 1;
+}
+
+/* Переставляется только панель в workspace; карточки имеют свой flex-порядок. */
+.workspace > #noise {
+    order: -1;
+}
+
+/* --- Эксперименты flex-grow, flex-shrink и flex-basis --- */
+.flex-demo-scroll {
+    max-width: 100%;
+    margin: 10px 0;
+    overflow-x: auto;
+}
+
+.flex-demo,
+.percent-demo {
+    display: flex;
+    align-items: stretch;
+    height: 38px;
+}
+
+.flex-demo--grow {
+    width: 600px;
+}
+
+.flex-demo--shrink {
+    width: 360px;
+}
+
+.flex-demo__a,
+.flex-demo__b,
+.percent-demo > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    font-size: 13px;
+    color: #fff;
+    background-color: #336d98;
+}
+
+.flex-demo__a {
+    flex: 1 1 200px;
+}
+
+.flex-demo__b {
+    flex: 2 3 200px;
+    background-color: #347d6d;
+}
+
+.flex-demo--shrink .flex-demo__a {
+    flex-basis: 240px;
+}
+
+.flex-demo--shrink .flex-demo__b {
+    flex-basis: 240px;
+}
+
+.percent-demo {
+    margin-top: 8px;
+}
+
+.percent-demo > div:first-child {
+    flex: 0 0 30%;
+    align-self: center;
+    height: 28px;
+}
+
+.percent-demo > div:last-child {
+    flex: 0 0 70%;
+    background-color: #347d6d;
+}
+
+/* --- Главная страница и подвал --- */
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-list__link {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 15px;
+    border: 1px solid #d5dee6;
+    border-radius: 4px;
+    background-color: #f9fbfc;
+}
+
+.footer {
+    margin-top: auto;
+    padding: 12px;
+    text-align: center;
+    color: #526676;
+}
+
+/* --- Адаптация: рабочая область меняет направление на узком экране --- */
+@media (max-width: 1100px) {
+    .dashboard--advanced .workspace {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 760px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .dashboard__sidebar,
+    .dashboard--advanced .dashboard__sidebar {
+        position: static;
+        flex: 0 0 auto;
+        align-self: stretch;
+        width: 100%;
+        min-height: 0;
+        max-height: none;
+    }
+
+    .dashboard__main {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav__link--home {
+        margin-top: 0;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+/* --- Индивидуальное выравнивание карточек базового уровня --- */
+.basic-page .card {
+    align-self: stretch;
+}
+
+/* --- Карточки общего примера и пространство между линиями --- */
+#sensors .card {
+    flex: 1 1 220px;
+}
+
+#components .cards,
+#overview .cards {
+    min-height: 180px;
+}

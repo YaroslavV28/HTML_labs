@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель мониторинга РЭС</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="dashboard__sidebar">
+            <p class="dashboard__logo">РЭС-Монитор</p>
+            <nav class="nav" aria-label="Разделы панели">
+                <a class="nav__link" href="#sensors">Датчики</a>
+                <a class="nav__link" href="#events">Журнал</a>
+                <a class="nav__link nav__link--home" href="../index.html">Все задания</a>
+            </nav>
+            <p class="dashboard__note">Учебный макет · ЛР №5</p>
+        </aside>
+        <main class="dashboard__main">
+            <header class="topbar">
+                <div>
+                    <h1>Панель мониторинга РЭС</h1>
+                    <p class="muted">Демонстрационные данные</p>
+                </div>
+                <div class="topbar__status">
+                    <span class="status status--ok">Демо</span>
+                    <time datetime="2026-12-18T10:15:22">10:15:22</time>
+                </div>
+            </header>
+        <section class="panel" id="sensors">
+            <h2>Показатели датчиков</h2>
+            <div class="cards">
+            <article class="card card--ok">
+                <h3 class="card__title">Температура</h3>
+                <p class="card__value">42,8 °C</p>
+                <p>Датчик T-01</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            <article class="card card--ok">
+                <h3 class="card__title">Давление</h3>
+                <p class="card__value">101,3 кПа</p>
+                <p>Датчик P-02</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            <article class="card card--warning">
+                <h3 class="card__title">Напряжение питания</h3>
+                <p class="card__value">19,4 В</p>
+                <p>Датчик U-03</p>
+                <span class="status status--warning">Внимание</span>
+            </article>
+            <article class="card card--ok">
+                <h3 class="card__title">Частота сигнала</h3>
+                <p class="card__value">1,25 ГГц</p>
+                <p>Датчик F-04</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            </div>
+        </section>
+        <section class="panel" id="events">
+            <h2>Журнал событий</h2>
+            <ul class="event-log">
+                <li>10:14:58 — Опрос датчиков завершён</li>
+                <li>10:15:06 — Напряжение ниже порога</li>
+                <li>10:15:12 — Канал связи стабилен</li>
+            </ul>
+        </section>
+            <footer class="footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
