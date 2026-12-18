@@ -1,0 +1,481 @@
+/* ===== Переменные и блочная модель ===== */
+:root {
+    --gap: 16px;
+    --small-gap: 8px;
+    --sidebar: 208px;
+    --telemetry: 280px;
+    --card-min: 180px;
+    --row-min: 100px;
+    --surface: #ffffff;
+    --bg: #edf2f6;
+    --ink: #243746;
+    --muted: #526674;
+    --nav: #244258;
+    --border: #d3dee6;
+    --accent: #286d60;
+    --alarm: #a34a24;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font: 15px/1.5 'Segoe UI', Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+}
+h1, h2, h3, p {
+    margin: 0;
+}
+h1 {
+    font-size: clamp(22px, 2.4vw, 30px);
+}
+h2 {
+    font-size: 19px;
+}
+h3 {
+    font-size: 16px;
+}
+a {
+    color: #155677;
+}
+a:focus-visible {
+    outline: 3px solid #c17b24;
+}
+/* ===== Общие компоненты: Flexbox внутри блоков ===== */
+.panel, .card, .topbar, .footer {
+    min-width: 0;
+    padding: var(--gap);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+}
+.panel, .card, .sidebar, .footer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-gap);
+    overflow-wrap: anywhere;
+}
+.topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--gap);
+}
+.subtitle {
+    color: var(--muted);
+}
+.sidebar {
+    padding: var(--gap);
+    border-radius: 6px;
+    color: white;
+    background: var(--nav);
+}
+.sidebar a {
+    color: white;
+}
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--small-gap);
+}
+.sidebar .nav {
+    flex-direction: column;
+}
+.nav__link {
+    padding: 8px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    background: #e6eff5;
+}
+.sidebar .nav__link {
+    background: #36566d;
+}
+.footer {
+    align-items: center;
+    text-align: center;
+    color: var(--muted);
+}
+.card {
+    justify-content: space-between;
+    border-top: 3px solid var(--accent);
+    background: #f9fbfc;
+}
+.card--alarm {
+    border-top-color: var(--alarm);
+}
+.card__value {
+    font-size: 24px;
+    font-weight: 700;
+}
+.badge {
+    align-self: flex-start;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 13px;
+    color: #19584a;
+    background: #dceee8;
+}
+.badge--alarm {
+    color: #873b1d;
+    background: #fce7d6;
+}
+.log {
+    margin: 0;
+    padding-left: 20px;
+}
+.log li {
+    padding: 5px 0;
+}
+/* ===== Общий пример: именованные области ===== */
+.dash {
+    display: grid;
+    grid-template-columns: var(--sidebar) minmax(0, 1fr) var(--telemetry);
+    grid-template-rows: auto 1fr auto auto;
+    grid-template-areas:
+        "header header header"
+        "sidebar content telemetry"
+        "sidebar log telemetry"
+        "footer footer footer";
+    gap: var(--gap);
+    min-height: 100vh;
+    padding: var(--gap);
+}
+.dash__header {
+    grid-area: header;
+}
+.dash__sidebar {
+    grid-area: sidebar;
+}
+.dash__content {
+    grid-area: content;
+}
+.dash__telemetry {
+    grid-area: telemetry;
+}
+.dash__log {
+    grid-area: log;
+}
+.dash__footer {
+    grid-area: footer;
+}
+.sensor-grid, .auto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min)), 1fr));
+    grid-auto-rows: minmax(var(--row-min), auto);
+    gap: var(--gap);
+}
+.telemetry-bar {
+    display: grid;
+    grid-template-columns: [start] minmax(0, 1fr) [mid] fit-content(120px) [end];
+    gap: var(--small-gap);
+    align-items: center;
+}
+.telemetry-bar__value {
+    justify-self: end;
+    font-weight: 700;
+}
+/* ===== Базовый уровень: явные линии и span ===== */
+.library-basic {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto repeat(2, minmax(var(--row-min), auto)) auto;
+    grid-template-areas:
+        "header header header"
+        "catalog catalog news"
+        "catalog catalog info"
+        "footer footer footer";
+    gap: var(--gap);
+    min-height: 100vh;
+    padding: var(--gap);
+}
+.library-basic__header {
+    grid-area: header;
+}
+.library-basic__catalog {
+    grid-column: 1 / span 2;
+    grid-row: 2 / 4;
+}
+.library-basic__news {
+    grid-column: 3 / 4;
+    grid-row: 2;
+}
+.library-basic__info {
+    grid-area: info;
+}
+.library-basic__footer {
+    grid-area: footer;
+}
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min)), 1fr));
+    gap: var(--gap);
+}
+.book {
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-gap);
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: #f9fbfc;
+}
+.book__cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 150px;
+    padding: var(--gap);
+    border-left: 7px solid #ffffff55;
+    border-radius: 3px;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    background: #36566d;
+}
+.book__cover--green {
+    background: #376a60;
+}
+.book__cover--rust {
+    background: #925b42;
+}
+.book__cover--purple {
+    background: #67557e;
+}
+.book__cover--tall {
+    min-height: 235px;
+}
+.book__cover small {
+    font-size: 12px;
+    font-weight: 400;
+}
+/* ===== Средний уровень: полный каркас и плотная сетка ===== */
+.library {
+    display: grid;
+    grid-template-columns: var(--sidebar) repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto auto auto auto auto auto;
+    grid-template-areas:
+        "header header header"
+        "sidebar summary summary"
+        "sidebar categories categories"
+        "sidebar catalog catalog"
+        "sidebar news info"
+        "footer footer footer";
+    gap: var(--gap);
+    padding: var(--gap);
+}
+.library__header {
+    grid-area: header;
+}
+.library__sidebar {
+    grid-area: sidebar;
+}
+.library__summary {
+    grid-area: summary;
+}
+.library__categories {
+    grid-area: categories;
+}
+.library__catalog {
+    grid-area: catalog;
+}
+.library__news {
+    grid-area: news;
+}
+.library__info {
+    grid-area: info;
+}
+.library__footer {
+    grid-area: footer;
+}
+/* Карточки не интерактивны, поэтому плотная упаковка не меняет порядок Tab. */
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: minmax(var(--row-min), auto);
+    grid-auto-flow: dense;
+    gap: var(--gap);
+}
+.book--wide {
+    grid-column: span 2;
+}
+.book--tall {
+    grid-row: span 2;
+}
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min)), 1fr));
+    gap: var(--gap);
+}
+.info-grid {
+    display: grid;
+    grid-template-columns: fit-content(150px) minmax(0, 1fr);
+    gap: var(--small-gap);
+    margin: 0;
+}
+.info-grid dd {
+    margin: 0;
+}
+/* ===== Продвинутый уровень: 10 областей, собственные линии ===== */
+.radar {
+    display: grid;
+    grid-template-columns: [left] var(--sidebar) [work-start] minmax(0, 1fr) [work-mid] minmax(0, 1fr) [right];
+    grid-template-rows: [top] auto [overview-start] auto [widgets-start] auto [detail-start] auto [log-start] auto [help-start] auto [footer-start] auto [bottom];
+    grid-template-areas:
+        "header header header"
+        "sidebar overview overview"
+        "sidebar sectors sectors"
+        "sidebar targets interference"
+        "sidebar events session"
+        "sidebar help help"
+        "footer footer footer";
+    gap: var(--gap);
+    min-height: 100vh;
+    padding: var(--gap);
+}
+.radar__header {
+    grid-area: header;
+    grid-column: left / right;
+}
+.radar__sidebar {
+    grid-area: sidebar;
+}
+.radar__overview {
+    grid-area: overview;
+}
+.radar__sectors {
+    grid-area: sectors;
+}
+.radar__targets {
+    grid-area: targets;
+}
+.radar__interference {
+    grid-area: interference;
+}
+.radar__events {
+    grid-area: events;
+}
+.radar__session {
+    grid-area: session;
+}
+.radar__footer {
+    grid-area: footer;
+}
+.radar__help {
+    grid-area: help;
+}
+.widget-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(160px, 1fr));
+    grid-auto-rows: minmax(var(--row-min), auto);
+    grid-auto-flow: dense;
+    gap: var(--gap);
+}
+.card--wide {
+    grid-column: span 2;
+}
+.session-grid {
+    display: grid;
+    grid-template-columns: minmax(min-content, max-content) minmax(0, 1fr);
+    gap: var(--small-gap);
+    margin: 0;
+}
+.session-grid dd {
+    margin: 0;
+    justify-self: end;
+    text-align: right;
+}
+/* ===== Эксперимент auto-fill / auto-fit ===== */
+.experiment {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    max-width: 1000px;
+    margin: var(--gap) auto;
+    padding: var(--gap);
+}
+.experiment__grid {
+    display: grid;
+    gap: var(--gap);
+    min-height: 110px;
+    padding: var(--small-gap);
+    border: 2px dashed #91a5b5;
+    background: #e5edf3;
+}
+.experiment__grid--fit {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min)), 1fr));
+}
+.experiment__grid--fill {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr));
+}
+/* ===== Меню заданий ===== */
+.home {
+    display: grid;
+    gap: var(--gap);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: var(--gap);
+}
+.home__links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: var(--gap);
+}
+/* ===== Адаптивная перестройка ===== */
+@media (max-width: 1150px) {
+    .dash {
+        grid-template-columns: var(--sidebar) minmax(0, 1fr);
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas: "header header" "sidebar content" "sidebar telemetry" "sidebar log" "footer footer";
+    }
+    .widget-grid {
+        grid-template-columns: repeat(2, minmax(160px, 1fr));
+    }
+    .book-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (max-width: 800px) {
+    .dash, .library, .radar, .library-basic {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: none;
+        grid-auto-rows: auto;
+    }
+    .dash {
+        grid-template-areas: "header" "sidebar" "content" "telemetry" "log" "footer";
+    }
+    .library {
+        grid-template-areas: "header" "sidebar" "summary" "categories" "catalog" "news" "info" "footer";
+    }
+    .library-basic {
+        grid-template-areas: "header" "catalog" "news" "info" "footer";
+    }
+    .library-basic__catalog {
+        grid-area: catalog;
+    }
+    .library-basic__news {
+        grid-area: news;
+    }
+    .radar {
+        grid-template-areas: "header" "sidebar" "overview" "sectors" "targets" "interference" "events" "session" "help" "footer";
+    }
+    .radar__header {
+        grid-area: header;
+    }
+    .sidebar .nav {
+        flex-direction: row;
+    }
+    .book-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 450px) {
+    .widget-grid, .book-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .card--wide, .book--wide, .book--tall {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}

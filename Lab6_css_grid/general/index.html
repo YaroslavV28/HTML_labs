@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>
+            Панель оператора РЭС
+        </title>
+        <link href="../css/styles.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <div class="dash">
+            <header class="topbar dash__header">
+                <div>
+                    <h1>
+                        Панель оператора РЭС
+                    </h1>
+                    <p class="subtitle">
+                        Общий пример · Учебные данные
+                    </p>
+                </div>
+                <a href="../index.html">
+                    Все задания
+                </a>
+            </header>
+            <aside class="sidebar dash__sidebar">
+                <h2>
+                    РЭС-Монитор
+                </h2>
+                <nav class="nav">
+                    <a class="nav__link" href="#sensors">
+                        Датчики
+                    </a>
+                    <a class="nav__link" href="#telemetry">
+                        Телеметрия
+                    </a>
+                    <a class="nav__link" href="#log">
+                        Журнал
+                    </a>
+                    <a class="nav__link" href="#experiment">
+                        Эксперимент
+                    </a>
+                </nav>
+            </aside>
+            <main class="panel dash__content" id="sensors">
+                <h2>
+                    Датчики
+                </h2>
+                <div class="sensor-grid">
+                    <article class="card">
+                        <h3>
+                            Т-01
+                        </h3>
+                        <p class="card__value">
+                            +21,4 °C
+                        </p>
+                        <p>
+                            Демонстрационное значение
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Т-02
+                        </h3>
+                        <p class="card__value">
+                            +23,0 °C
+                        </p>
+                        <p>
+                            Демонстрационное значение
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card card--alarm">
+                        <h3>
+                            Т-03
+                        </h3>
+                        <p class="card__value">
+                            +68,7 °C
+                        </p>
+                        <p>
+                            Демонстрационное значение
+                        </p>
+                        <span class="badge badge--alarm">
+                            Внимание
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Т-04
+                        </h3>
+                        <p class="card__value">
+                            +22,1 °C
+                        </p>
+                        <p>
+                            Демонстрационное значение
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                </div>
+            </main>
+            <section class="panel dash__telemetry" id="telemetry">
+                <h2>
+                    Телеметрия
+                </h2>
+                <div class="telemetry-bar">
+                    <span>
+                        Канал связи
+                    </span>
+                    <span class="telemetry-bar__value">
+                        Демо
+                    </span>
+                    <span>
+                        Датчики
+                    </span>
+                    <span class="telemetry-bar__value">
+                        4
+                    </span>
+                    <span>
+                        Состояние
+                    </span>
+                    <span class="telemetry-bar__value">
+                        Проверка
+                    </span>
+                </div>
+            </section>
+            <section class="panel dash__log" id="log">
+                <h2>
+                    Журнал событий
+                </h2>
+                <ul class="log">
+                    <li>
+                        Учебная панель открыта.
+                    </li>
+                    <li>
+                        Получены демонстрационные значения.
+                    </li>
+                    <li>
+                        Датчик Т-03 отмечен для проверки.
+                    </li>
+                </ul>
+            </section>
+            <footer class="footer dash__footer">
+                Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026
+            </footer>
+        </div>
+        <section class="experiment panel" id="experiment">
+            <h2>
+                Эксперимент: auto-fit и auto-fill
+            </h2>
+            <p>
+                Два одинаковых элемента в каждой сетке. Минимальный трек — 180 px, gap — 16 px. Сравните пустые треки на широком экране.
+            </p>
+            <h3>
+                auto-fit — пустые треки схлопываются
+            </h3>
+            <div class="experiment__grid experiment__grid--fit">
+                <article class="card">
+                    Датчик Т-01
+                </article>
+                <article class="card">
+                    Датчик Т-02
+                </article>
+            </div>
+            <h3>
+                auto-fill — пустые треки сохраняются
+            </h3>
+            <div class="experiment__grid experiment__grid--fill">
+                <article class="card">
+                    Датчик Т-01
+                </article>
+                <article class="card">
+                    Датчик Т-02
+                </article>
+            </div>
+        </section>
+    </body>
+</html>
