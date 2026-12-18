@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Панель декорирования датчиков
+  </title>
+  <link href="../css/styles.css" rel="stylesheet"/>
+ </head>
+ <body class="">
+  <div class="page">
+   <header class="header">
+    <div>
+     <h1>
+      Панель декорирования датчиков
+     </h1>
+     <p class="header__subtitle">
+      Общий пример · демонстрационные данные
+     </p>
+    </div>
+    <nav aria-label="Навигация" class="nav">
+     <a class="nav__link" href="../index.html">
+      Все задания
+     </a>
+     <a class="nav__link" href="#sensors">
+      Датчики
+     </a>
+     <a class="nav__link" href="#camera">
+      Камера
+     </a>
+    </nav>
+    <span class="neon">
+     ТЕСТ-РЕЖИМ
+    </span>
+   </header>
+   <main class="main">
+    <section class="panel" id="sensors">
+     <h2>
+      Датчики
+     </h2>
+     <div class="cards">
+      <article class="card card--normal">
+       <h3>
+        Давление
+       </h3>
+       <p class="card__value">
+        12,4 кПа
+       </p>
+       <p class="card__note">
+        Показание датчика
+       </p>
+       <span class="badge">
+        Норма
+       </span>
+      </article>
+      <article class="card card--alarm">
+       <h3>
+        Температура
+       </h3>
+       <p class="card__value">
+        94 °C
+       </p>
+       <p class="card__note">
+        Превышение порога
+       </p>
+       <span class="badge badge--alarm">
+        Авария
+       </span>
+      </article>
+      <article class="card card--disabled">
+       <h3>
+        Влажность
+       </h3>
+       <p class="card__value">
+        —
+       </p>
+       <p class="card__note">
+        Модуль отключён
+       </p>
+       <span class="badge badge--muted">
+        Отключён
+       </span>
+      </article>
+     </div>
+    </section>
+    <div class="split">
+     <section class="panel">
+      <h2>
+       Загрузка канала
+      </h2>
+      <div aria-label="Загрузка: 62 процента" class="gauge" role="img">
+       <span aria-hidden="true" class="gauge__value">
+        62%
+       </span>
+      </div>
+      <p class="caption">
+       Загрузка
+      </p>
+     </section>
+     <section class="panel">
+      <h2>
+       Камера оператора
+      </h2>
+      <figure class="frame">
+       <img alt="Учебная векторная иллюстрация" class="frame__image frame__image--enhanced" height="320" src="../img/camera.svg" width="640"/>
+       <figcaption class="frame__caption">
+        Условная иллюстрация, contrast + brightness + saturate
+       </figcaption>
+      </figure>
+     </section>
+    </div>
+    <section class="panel" id="camera">
+     <h2>
+      Сравнение кадров
+     </h2>
+     <div class="split">
+      <figure class="frame">
+       <img alt="Учебная векторная иллюстрация" class="frame__image" height="320" src="../img/camera.svg" width="640"/>
+       <figcaption class="frame__caption">
+        До обработки
+       </figcaption>
+      </figure>
+      <figure class="frame">
+       <img alt="Учебная векторная иллюстрация" class="frame__image frame__image--blurred" height="320" src="../img/camera.svg" width="640"/>
+       <figcaption class="frame__caption">
+        После: blur + grayscale + sepia
+       </figcaption>
+      </figure>
+     </div>
+    </section>
+   </main>
+   <footer class="footer">
+    Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026
+   </footer>
+  </div>
+ </body>
+</html>
