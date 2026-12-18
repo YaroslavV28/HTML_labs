@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пульт радиолокационного наблюдения</title>
+    <link rel="stylesheet" href="../preview/advanced.css" data-preview />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="navbar">
+        <div><h1>Пульт радиолокационного наблюдения</h1><p>Вариант №14 · Продвинутый уровень · условные данные</p></div>
+        <nav class="navbar__nav" aria-label="Навигация"><a class="navbar__link navbar__link--active" href="../index.html">Все задания</a><a class="navbar__link" href="#sectors">Секторы</a>
+<a class="navbar__link" href="#targets">Цели</a>
+<a class="navbar__link" href="#noise">Помехи</a>
+<a class="navbar__link" href="#archive">Архив</a>
+<a class="navbar__link" href="#events">Журнал</a>
+</nav>
+      </header>
+      <main class="shell__body">
+        <div class="dashboard">
+        <section class="panel dashboard__wide" id="sectors">
+  <h2>Секторы</h2>
+  <div class="panel__grid">
+<article class="card card--normal card--expanded">
+  <h3 class="card__title">Сектор A</h3>
+  <p class="card__value">Активен</p>
+  <p class="card__note">Учебная область</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card">
+  <h3 class="card__title">Сектор B</h3>
+  <p class="card__value">Ожидание</p>
+  <p class="card__note">Учебная область</p>
+  <span class="badge badge--idle">Ожидание</span>
+</article>
+<article class="card card--compact">
+  <h3 class="card__title">Сектор C</h3>
+  <p class="card__value">Недоступен</p>
+  <p class="card__note">Без подключения</p>
+  <span class="badge badge--offline">Нет связи</span>
+</article>
+  </div>
+</section><section class="panel" id="targets">
+  <h2>Условные цели</h2>
+  <div class="panel__grid">
+<article class="card card--normal">
+  <h3 class="card__title">Метка T-01</h3>
+  <p class="card__value">Запись</p>
+  <p class="card__note">Демонстрационный объект</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--warning">
+  <h3 class="card__title">Метка T-02</h3>
+  <p class="card__value">Проверка</p>
+  <p class="card__note">Демонстрационный объект</p>
+  <span class="badge badge--warning">Внимание</span>
+</article>
+  </div>
+</section><section class="panel" id="noise">
+  <h2>Помехи (условно)</h2>
+  <div class="panel__grid">
+<article class="card card--normal">
+  <h3 class="card__title">Индикатор A</h3>
+  <p class="card__value">Низкий</p>
+  <p class="card__note">Учебное состояние</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--alarm">
+  <h3 class="card__title">Индикатор B</h3>
+  <p class="card__value">Высокий</p>
+  <p class="card__note">Учебное состояние</p>
+  <span class="badge badge--alarm">Тревога</span>
+</article>
+  </div>
+</section><section class="panel dashboard__wide" id="archive">
+  <h2>Архив</h2>
+<article class="archive"><p class="archive__label">Учебная запись №1</p><span class="badge badge--archive">Архив</span></article>
+<article class="archive"><p class="archive__label">Учебная запись №2</p><span class="badge badge--offline">Нет связи</span></article>
+</section><section class="panel dashboard__wide" id="events">
+  <h2>Журнал</h2>
+<ul class="event-log">
+  <li class="event-log__item">10:12 — Открыта демонстрационная панель</li>
+  <li class="event-log__item">10:15 — Показаны записи архива</li>
+</ul>
+</section>
+        </div>
+      </main>
+      <footer class="shell__footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+    </div>
+    <!-- vite-entry:../src/advanced.js -->
+  </body>
+</html>
