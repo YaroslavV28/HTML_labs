@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерфейс оператора РЛС</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+</head>
+<body class="page page--advanced">
+    <header class="page__header">
+        <div class="page__header-inner">
+            <div>
+                <h1>Интерфейс оператора РЛС</h1>
+                <p class="page__subtitle">Вариант №14 · Продвинутый уровень · Статический макет · Mobile First</p>
+            </div>
+            <nav class="main-nav" aria-label="Основная навигация"><a class="main-nav__link" href="../index.html">Все задания</a><a class="main-nav__link" href="desktop.html">Desktop First</a></nav>
+        </div>
+    </header>
+    <main class="page__main">
+<div class="layout layout--advanced"><aside class="panel panel--navigation">
+<h2>Учебный стенд</h2>
+<nav class="side-nav" aria-label="Разделы панели"><a class="side-nav__link" href="#sectors">Секторы</a><a class="side-nav__link" href="#targets">Условные цели</a><a class="side-nav__link" href="#interference">Помехи</a><a class="side-nav__link" href="#events">Журнал</a></nav>
+</aside><div class="stack"><section class="panel" id="sectors">
+<h2>Секторы обзора</h2>
+<div class="cards cards--adaptive">
+<article class="metric-card">
+    <h3>Сектор А</h3>
+    <p class="metric-card__value">Активен</p>
+    <p class="metric-card__note">Учебная область</p>
+    <span class="status">Норма</span>
+</article>
+<article class="metric-card metric-card--warning">
+    <h3>Сектор Б</h3>
+    <p class="metric-card__value">Проверка</p>
+    <p class="metric-card__note">Условное состояние</p>
+    <span class="status status--warning">Внимание</span>
+</article>
+<article class="metric-card metric-card--idle">
+    <h3>Сектор В</h3>
+    <p class="metric-card__value">Ожидание</p>
+    <p class="metric-card__note">Нет подключения</p>
+    <span class="status status--idle">Ожидание</span>
+</article>
+</div>
+</section><section class="panel" id="targets">
+<h2>Условные цели</h2>
+<p class="panel__note">На узком экране таблица прокручивается внутри своего блока.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Демонстрационная таблица">
+<table class="telemetry-table"><caption>Условные записи учебного макета</caption><thead><tr><th scope="col">Метка</th><th scope="col">Раздел</th><th scope="col">Состояние</th><th scope="col">Комментарий</th></tr></thead><tbody><tr><td>T-01</td><td>А</td><td>Запись</td><td>Демонстрационные данные</td></tr><tr><td>T-02</td><td>Б</td><td>Проверка</td><td>Условная запись</td></tr><tr><td>T-03</td><td>В</td><td>Ожидание</td><td>Нет подключения</td></tr></tbody></table></div>
+</section></div><div class="stack"><section class="panel" id="interference">
+<h2>Помехи (условно)</h2>
+<div class="cards cards--single">
+<article class="metric-card">
+    <h3>Индикатор A</h3>
+    <p class="metric-card__value">Низкий</p>
+    <p class="metric-card__note">Учебное состояние</p>
+    <span class="status">Норма</span>
+</article>
+<article class="metric-card metric-card--warning">
+    <h3>Индикатор B</h3>
+    <p class="metric-card__value">Средний</p>
+    <p class="metric-card__note">Учебное состояние</p>
+    <span class="status status--warning">Внимание</span>
+</article>
+</div>
+</section><section class="panel" id="events">
+<h2>Журнал событий</h2>
+<ul class="event-log__list"><li class="event-log__item">10:12 — Макет открыт</li><li class="event-log__item">10:14 — Показаны условные записи</li><li class="event-log__item">10:15 — Обновлена демонстрационная сводка</li></ul>
+</section></div></div>
+    </main>
+    <footer class="page__footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+</body>
+</html>
