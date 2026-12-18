@@ -1,0 +1,21 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/mixins" as m;
+
+.archive {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: t.$space-sm;
+  padding: t.$space-md;
+  @include m.surface;
+
+  &__label {
+    overflow-wrap: anywhere;
+  }
+
+  // Desktop First: на небольшом экране статус переносится вниз.
+  @include m.until {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+}

@@ -1,0 +1,18 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/functions" as f;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px t.$space-sm;
+  border-radius: t.$radius-md;
+  font-size: f.rem(13px);
+
+  // Шесть модификаторов из карты состояний.
+  @each $name, $value in t.$states {
+    &--#{$name} {
+      color: f.contrast-text($value);
+      background: $value;
+    }
+  }
+}

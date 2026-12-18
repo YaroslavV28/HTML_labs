@@ -1,0 +1,37 @@
+@use "sass:color";
+@use "tokens" as t;
+
+// Миксин без параметров для базового уровня.
+@mixin surface {
+  border: 1px solid t.$color-border;
+  border-radius: t.$radius-md;
+  background: t.$color-surface;
+}
+
+@mixin panel($padding: t.$space-md) {
+  padding: $padding;
+  @include surface;
+}
+
+@mixin state-border($color) {
+  border-top: 4px solid $color;
+  background: color.adjust(t.$color-surface, $lightness: -2%);
+}
+
+@mixin from($width: t.$bp-tablet) {
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+@mixin until($width: t.$bp-desktop) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin grid($minimum: 220px, $gap: t.$space-md) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, $minimum), 1fr));
+  gap: $gap;
+}

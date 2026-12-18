@@ -1,0 +1,16 @@
+@use "../abstracts/tokens" as t;
+
+.event-log {
+  display: flex;
+  flex-direction: column;
+  gap: t.$space-sm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    padding: t.$space-sm t.$space-md;
+    border-left: 3px solid t.$color-primary;
+    background: t.$color-bg;
+  }
+}

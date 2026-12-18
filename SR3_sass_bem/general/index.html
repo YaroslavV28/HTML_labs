@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Панель мониторинга телеметрии</title>
+    <link rel="stylesheet" href="../preview/main.css" data-preview />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="navbar">
+        <div><h1>Панель мониторинга телеметрии</h1><p>Общий пример · демонстрационные данные</p></div>
+        <nav class="navbar__nav" aria-label="Навигация"><a class="navbar__link navbar__link--active" href="../index.html">Все задания</a><a class="navbar__link" href="#sensors">Датчики</a>
+<a class="navbar__link" href="#events">Журнал</a>
+</nav>
+      </header>
+      <main class="shell__body">
+
+        <section class="panel" id="sensors">
+  <h2>Датчики</h2>
+  <div class="panel__grid">
+<article class="card card--alarm">
+  <h3 class="card__title">Температура</h3>
+  <p class="card__value">84 °C</p>
+  <p class="card__note">Датчик T-01</p>
+  <span class="badge badge--alarm">Критично</span>
+</article>
+<article class="card card--normal">
+  <h3 class="card__title">Напряжение</h3>
+  <p class="card__value">12,4 В</p>
+  <p class="card__note">Датчик V-02</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+<article class="card card--normal">
+  <h3 class="card__title">Влажность</h3>
+  <p class="card__value">45 %</p>
+  <p class="card__note">Датчик H-03</p>
+  <span class="badge badge--normal">Норма</span>
+</article>
+  </div>
+</section><section class="panel" id="events">
+  <h2>Журнал событий</h2>
+<ul class="event-log">
+  <li class="event-log__item">10:12 — Панель открыта</li>
+  <li class="event-log__item">10:15 — Обновлены учебные значения</li>
+</ul>
+</section>
+
+      </main>
+      <footer class="shell__footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+    </div>
+    <!-- vite-entry:../src/main.js -->
+  </body>
+</html>

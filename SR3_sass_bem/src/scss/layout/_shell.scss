@@ -1,0 +1,30 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/mixins" as m;
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  gap: t.$space-md;
+  min-height: 100vh;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: t.$space-md;
+
+  &__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: t.$space-md;
+    min-width: 0;
+  }
+
+  &__footer {
+    padding: t.$space-md;
+    text-align: center;
+    color: t.$color-muted;
+  }
+
+  @include m.from {
+    padding: t.$space-lg;
+  }
+}

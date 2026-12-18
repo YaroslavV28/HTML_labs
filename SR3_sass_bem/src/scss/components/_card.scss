@@ -1,0 +1,48 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/mixins" as m;
+@use "../abstracts/functions" as f;
+@use "sass:map";
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: t.$space-sm;
+  min-width: 0;
+  @include m.panel;
+
+  &__title {
+    font-size: f.rem(16px);
+    color: t.$color-muted;
+  }
+
+  &__value {
+    font-size: f.rem(26px);
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  &__note {
+    color: t.$color-muted;
+  }
+
+  &--normal {
+    @include m.state-border(map.get(t.$states, normal));
+  }
+
+  &--warning {
+    @include m.state-border(map.get(t.$states, warning));
+  }
+
+  &--alarm {
+    @include m.state-border(map.get(t.$states, alarm));
+  }
+
+  &--compact {
+    padding: t.$space-sm;
+  }
+
+  &--expanded {
+    padding: t.$space-lg;
+  }
+}

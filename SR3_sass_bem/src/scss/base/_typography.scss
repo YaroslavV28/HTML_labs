@@ -1,0 +1,29 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/functions" as f;
+
+body {
+  font-family: t.$font-family-main;
+  font-size: t.$font-base;
+  line-height: 1.5;
+  color: t.$color-text;
+  background: t.$color-bg;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: t.$font-title;
+}
+
+h2 {
+  font-size: f.rem(20px);
+}
+
+a {
+  color: t.$color-primary;
+}

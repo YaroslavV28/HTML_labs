@@ -1,0 +1,27 @@
+@use "sass:math";
+@use "sass:color";
+
+// Перевод пикселей в rem.
+@function rem($px, $base: 16px) {
+  @return math.div($px, $base) * 1rem;
+}
+
+// Выбор более контрастного текста через относительную яркость.
+@function linear-channel($value) {
+  $channel: math.div($value, 255);
+  @if $channel <= 0.04045 {
+    @return math.div($channel, 12.92);
+  }
+  @return math.pow(math.div($channel + 0.055, 1.055), 2.4);
+}
+
+@function contrast-text($background) {
+  $r: linear-channel(color.channel($background, "red", $space: rgb));
+  $g: linear-channel(color.channel($background, "green", $space: rgb));
+  $b: linear-channel(color.channel($background, "blue", $space: rgb));
+  $luminance: $r * 0.2126 + $g * 0.7152 + $b * 0.0722;
+  @if $luminance > 0.179 {
+    @return #000;
+  }
+  @return #fff;
+}

@@ -1,0 +1,20 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/mixins" as m;
+
+.dashboard {
+  display: grid;
+  gap: t.$space-md;
+  min-width: 0;
+
+  &__wide {
+    min-width: 0;
+  }
+
+  @include m.from(t.$bp-desktop) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    &__wide {
+      grid-column: 1 / -1;
+    }
+  }
+}

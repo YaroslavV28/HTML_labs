@@ -1,0 +1,42 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/mixins" as m;
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: t.$space-md;
+  padding: t.$space-lg;
+  border-radius: t.$radius-md;
+  color: #fff;
+  background: t.$color-primary;
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: t.$space-sm;
+  }
+
+  &__link {
+    padding: t.$space-sm;
+    border: 1px solid transparent;
+    border-radius: t.$radius-md;
+    color: #fff;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      border-color: #fff;
+    }
+
+    &--active {
+      border-color: #fff;
+    }
+  }
+
+  @include m.from {
+    flex-direction: row;
+    align-items: center;
+  }
+}

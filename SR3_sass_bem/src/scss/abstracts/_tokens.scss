@@ -1,0 +1,25 @@
+// Дизайн-токены; тема задаётся перед первым подключением модуля.
+$color-bg: #edf2f5 !default;
+$color-surface: #fff !default;
+$color-primary: #23536a !default;
+$color-text: #213744 !default;
+$color-muted: #526674 !default;
+$color-border: #cbd6dd !default;
+$space-unit: 8px !default;
+$space-sm: $space-unit;
+$space-md: $space-unit * 2;
+$space-lg: $space-unit * 3;
+$radius-md: 8px !default;
+$font-family-main: "Segoe UI", Arial, sans-serif !default;
+$font-base: 1rem !default;
+$font-title: 1.5rem !default;
+$bp-tablet: 768px !default;
+$bp-desktop: 1100px !default;
+$states: (
+  normal: #24705c,
+  warning: #97610b,
+  alarm: #a83131,
+  idle: #586976,
+  offline: #48566c,
+  archive: #65518c,
+) !default;

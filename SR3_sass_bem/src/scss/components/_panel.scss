@@ -1,0 +1,18 @@
+@use "../abstracts/tokens" as t;
+@use "../abstracts/mixins" as m;
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: t.$space-md;
+  min-width: 0;
+  @include m.panel(t.$space-lg);
+
+  &__subtitle {
+    color: t.$color-muted;
+  }
+
+  &__grid {
+    @include m.grid;
+  }
+}
