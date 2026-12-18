@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>
+            Интерфейс оператора РЛС
+        </title>
+        <link href="../css/styles.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <main class="radar">
+            <header class="topbar radar__header">
+                <div>
+                    <h1>
+                        Интерфейс оператора РЛС
+                    </h1>
+                    <p class="subtitle">
+                        Вариант №14 · Продвинутый уровень · Условные данные
+                    </p>
+                </div>
+                <a href="../index.html">
+                    Все задания
+                </a>
+            </header>
+            <aside class="sidebar radar__sidebar">
+                <h2>
+                    РЛС · Учебный стенд
+                </h2>
+                <nav class="nav">
+                    <a class="nav__link" href="#overview">
+                        Сводка
+                    </a>
+                    <a class="nav__link" href="#sectors">
+                        Секторы обзора
+                    </a>
+                    <a class="nav__link" href="#targets">
+                        Цели
+                    </a>
+                    <a class="nav__link" href="#interference">
+                        Помехи
+                    </a>
+                    <a class="nav__link" href="#events">
+                        Журнал
+                    </a>
+                    <a class="nav__link" href="#session">
+                        Сеанс
+                    </a>
+                    <a class="nav__link" href="#help">
+                        Справка
+                    </a>
+                </nav>
+            </aside>
+            <section class="panel radar__overview" id="overview">
+                <h2>
+                    Сводка состояния
+                </h2>
+                <div class="summary-grid">
+                    <article class="card">
+                        <h3>
+                            Секторы
+                        </h3>
+                        <p class="card__value">
+                            3
+                        </p>
+                        <p>
+                            Учебные области
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Метки
+                        </h3>
+                        <p class="card__value">
+                            2
+                        </p>
+                        <p>
+                            Условные записи
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Режим
+                        </h3>
+                        <p class="card__value">
+                            Демо
+                        </p>
+                        <p>
+                            Статические данные
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                </div>
+            </section>
+            <section class="panel radar__sectors" id="sectors">
+                <h2>
+                    Секторы обзора
+                </h2>
+                <div class="widget-grid">
+                    <article class="card card--wide">
+                        <h3>
+                            Сектор A
+                        </h3>
+                        <p class="card__value">
+                            Активен
+                        </p>
+                        <p>
+                            Учебная область A
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Сектор B
+                        </h3>
+                        <p class="card__value">
+                            Активен
+                        </p>
+                        <p>
+                            Учебная область B
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card card--wide">
+                        <h3>
+                            Сектор C
+                        </h3>
+                        <p class="card__value">
+                            Ожидание
+                        </p>
+                        <p>
+                            Учебная область C
+                        </p>
+                        <span class="badge">
+                            Ожидание
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Общий статус
+                        </h3>
+                        <p class="card__value">
+                            Демо
+                        </p>
+                        <p>
+                            Макет интерфейса
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card">
+                        <h3>
+                            Сведения
+                        </h3>
+                        <p class="card__value">
+                            Условные
+                        </p>
+                        <p>
+                            Без подключения
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                </div>
+            </section>
+            <section class="panel radar__targets" id="targets">
+                <h2>
+                    Условные цели
+                </h2>
+                <div class="auto-grid">
+                    <article class="card">
+                        <h3>
+                            Метка T-01
+                        </h3>
+                        <p class="card__value">
+                            Запись
+                        </p>
+                        <p>
+                            Демонстрационный объект
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card card--alarm">
+                        <h3>
+                            Метка T-02
+                        </h3>
+                        <p class="card__value">
+                            Запись
+                        </p>
+                        <p>
+                            Демонстрационный объект
+                        </p>
+                        <span class="badge badge--alarm">
+                            Проверка
+                        </span>
+                    </article>
+                </div>
+            </section>
+            <section class="panel radar__interference" id="interference">
+                <h2>
+                    Помехи
+                </h2>
+                <div class="auto-grid">
+                    <article class="card">
+                        <h3>
+                            Индикатор A
+                        </h3>
+                        <p class="card__value">
+                            Низкий
+                        </p>
+                        <p>
+                            Условное состояние
+                        </p>
+                        <span class="badge">
+                            Норма
+                        </span>
+                    </article>
+                    <article class="card card--alarm">
+                        <h3>
+                            Индикатор B
+                        </h3>
+                        <p class="card__value">
+                            Средний
+                        </p>
+                        <p>
+                            Условное состояние
+                        </p>
+                        <span class="badge badge--alarm">
+                            Внимание
+                        </span>
+                    </article>
+                </div>
+            </section>
+            <section class="panel radar__events" id="events">
+                <h2>
+                    Журнал событий
+                </h2>
+                <ul class="log">
+                    <li>
+                        Учебная панель открыта.
+                    </li>
+                    <li>
+                        Показаны условные метки.
+                    </li>
+                    <li>
+                        Отображены индикаторы состояния.
+                    </li>
+                </ul>
+            </section>
+            <section class="panel radar__session" id="session">
+                <h2>
+                    Сведения о сеансе
+                </h2>
+                <dl class="session-grid">
+                    <dt>
+                        Режим
+                    </dt>
+                    <dd>
+                        Учебный
+                    </dd>
+                    <dt>
+                        Источник данных
+                    </dt>
+                    <dd>
+                        Статические примеры
+                    </dd>
+                    <dt>
+                        Версия
+                    </dt>
+                    <dd>
+                        1.0
+                    </dd>
+                </dl>
+            </section>
+            <section class="panel radar__help" id="help">
+                <h2>
+                    Справка
+                </h2>
+                <p>
+                    Макет демонстрирует CSS Grid и Flexbox. Не подключается к оборудованию и не выполняет обнаружение или управление. На широком экране используются три колонки, на узком — одна.
+                </p>
+            </section>
+            <footer class="footer radar__footer">
+                Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026
+            </footer>
+        </main>
+    </body>
+</html>
