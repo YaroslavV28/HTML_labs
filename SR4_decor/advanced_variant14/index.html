@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Интерфейс оператора РЛС
+  </title>
+  <link href="../css/styles.css" rel="stylesheet"/>
+ </head>
+ <body class="">
+  <div class="page">
+   <header class="header">
+    <div>
+     <h1>
+      Интерфейс оператора РЛС
+     </h1>
+     <p class="header__subtitle">
+      Вариант №14 · Продвинутый уровень · статические условные данные
+     </p>
+    </div>
+    <nav aria-label="Навигация" class="nav">
+     <a class="nav__link" href="../index.html">
+      Все задания
+     </a>
+     <a class="nav__link" href="#sectors">
+      Секторы
+     </a>
+     <a class="nav__link" href="#targets">
+      Цели
+     </a>
+     <a class="nav__link" href="#filters">
+      Фильтры
+     </a>
+    </nav>
+    <span class="neon neon--alarm">
+     АВАРИЯ · ДЕМО
+    </span>
+   </header>
+   <main class="main">
+    <section class="panel" id="sectors">
+     <h2>
+      Секторы обзора
+     </h2>
+     <div class="cards">
+      <article class="card card--normal">
+       <h3>
+        Сектор A
+       </h3>
+       <p class="card__value">
+        Активен
+       </p>
+       <p class="card__note">
+        Учебная область
+       </p>
+       <span class="badge">
+        Норма
+       </span>
+      </article>
+      <article class="card card--alarm">
+       <h3>
+        Сектор B
+       </h3>
+       <p class="card__value">
+        Проверка
+       </p>
+       <p class="card__note">
+        Условное состояние
+       </p>
+       <span class="badge badge--alarm">
+        Внимание
+       </span>
+      </article>
+      <article class="card card--disabled">
+       <h3>
+        Сектор C
+       </h3>
+       <p class="card__value">
+        —
+       </p>
+       <p class="card__note">
+        Нет подключения
+       </p>
+       <span class="badge badge--muted">
+        Отключён
+       </span>
+      </article>
+     </div>
+    </section>
+    <div class="split">
+     <section class="panel" id="targets">
+      <h2>
+       Условные цели
+      </h2>
+      <div class="cards">
+       <article class="card card--normal">
+        <h3>
+         Метка T-01
+        </h3>
+        <p class="card__value">
+         Запись
+        </p>
+        <p class="card__note">
+         Демонстрационный объект
+        </p>
+        <span class="badge">
+         Норма
+        </span>
+       </article>
+       <article class="card card--normal">
+        <h3>
+         Метка T-02
+        </h3>
+        <p class="card__value">
+         Запись
+        </p>
+        <p class="card__note">
+         Демонстрационный объект
+        </p>
+        <span class="badge">
+         Норма
+        </span>
+       </article>
+      </div>
+     </section>
+     <section class="panel">
+      <h2>
+       Сводный индикатор
+      </h2>
+      <div aria-label="Условное заполнение: 62 процента" class="gauge" role="img">
+       <span aria-hidden="true" class="gauge__value">
+        62%
+       </span>
+      </div>
+      <p class="caption">
+       Условное заполнение
+      </p>
+      <p>
+       <a class="action" href="#filters">
+        К сравнению фильтров
+       </a>
+      </p>
+     </section>
+    </div>
+    <section class="panel" id="filters">
+     <h2>
+      Фильтры: до / после
+     </h2>
+     <table class="table">
+      <thead>
+       <tr>
+        <th scope="col">
+         Эффект
+        </th>
+        <th scope="col">
+         До
+        </th>
+        <th scope="col">
+         После
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <th scope="row">
+         Контраст и яркость
+        </th>
+        <td>
+         <figure class="frame">
+          <img alt="Учебная векторная иллюстрация" class="frame__image" height="320" src="../img/camera.svg" width="640"/>
+          <figcaption class="frame__caption">
+           Исходный
+          </figcaption>
+         </figure>
+        </td>
+        <td>
+         <figure class="frame">
+          <img alt="Учебная векторная иллюстрация" class="frame__image frame__image--enhanced" height="320" src="../img/camera.svg" width="640"/>
+          <figcaption class="frame__caption">
+           contrast + brightness + saturate
+          </figcaption>
+         </figure>
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         Размытие и тон
+        </th>
+        <td>
+         <figure class="frame">
+          <img alt="Учебная векторная иллюстрация" class="frame__image" height="320" src="../img/camera.svg" width="640"/>
+          <figcaption class="frame__caption">
+           Исходный
+          </figcaption>
+         </figure>
+        </td>
+        <td>
+         <figure class="frame">
+          <img alt="Учебная векторная иллюстрация" class="frame__image frame__image--blurred" height="320" src="../img/camera.svg" width="640"/>
+          <figcaption class="frame__caption">
+           blur + grayscale + sepia
+          </figcaption>
+         </figure>
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </section>
+    <section class="panel">
+     <h2>
+      Журнал
+     </h2>
+     <p>
+      10:15 — открыт учебный макет. Состояния условные, связи с оборудованием нет.
+     </p>
+    </section>
+   </main>
+   <footer class="footer">
+    Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026
+   </footer>
+  </div>
+ </body>
+</html>
