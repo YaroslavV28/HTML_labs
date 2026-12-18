@@ -1,0 +1,22 @@
+{
+  "name": "sr3-sass-bem",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "stylelint \"src/**/*.scss\"",
+    "format": "prettier --write \"src/**/*.{scss,js}\" \"**/*.html\" vite.config.js package.json .stylelintrc.json .prettierrc.json README.md",
+    "format:check": "prettier --check \"src/**/*.{scss,js}\" \"**/*.html\" vite.config.js package.json .stylelintrc.json .prettierrc.json README.md",
+    "css:preview": "sass --no-source-map src/scss/main.scss:preview/main.css src/scss/basic.scss:preview/basic.css src/scss/medium.scss:preview/medium.css src/scss/advanced.scss:preview/advanced.css"
+  },
+  "devDependencies": {
+    "vite": "^6.3.6",
+    "sass": "^1.89.2",
+    "stylelint": "^16.19.1",
+    "stylelint-config-standard-scss": "^15.0.1",
+    "prettier": "^3.5.3"
+  }
+}
