@@ -1,0 +1,225 @@
+/* ---------- База и дизайн-токены ---------- */
+:root {
+    --gap: clamp(0.75rem, 2vw, 1.5rem);
+    --radius: 0.65rem;
+    --header-height: 5rem;
+    --surface: #ffffff;
+    --background: #edf2f6;
+    --text: #203443;
+    --muted: #526676;
+    --accent: #205a75;
+    --border: #d3dee6;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+html {
+    font-size: 100%;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    font: 1rem/1.5 "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background: var(--background);
+    overflow-wrap: anywhere;
+}
+h1, h2, h3, p, ul {
+    margin: 0;
+}
+h1 {
+    font-size: clamp(1.25rem, 2.8vw, 2rem);
+    line-height: 1.2;
+}
+h2 {
+    font-size: 1.2rem;
+}
+h3 {
+    font-size: 1rem;
+}
+a {
+    color: var(--accent);
+}
+a:focus-visible, summary:focus-visible, .table-scroll:focus-visible {
+    outline: 0.15rem solid #b36b16;
+    outline-offset: 0.15rem;
+}
+img, svg {
+    max-width: 100%;
+    height: auto;
+}
+/* ---------- Общие компоненты ---------- */
+.page {
+    display: flex;
+    flex-direction: column;
+}
+.page__header {
+    padding: var(--gap);
+    color: #fff;
+    background: #23465d;
+}
+.page__header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: min(100%, 100rem);
+    margin-inline: auto;
+}
+.page__subtitle {
+    margin-top: 0.35rem;
+    color: #d5e5ee;
+    font-size: 0.9rem;
+}
+.page__main {
+    flex: 1;
+    width: min(calc(100% - 2rem), 100rem);
+    margin-inline: auto;
+    padding-block: var(--gap);
+}
+.page__footer {
+    padding: var(--gap);
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+.main-nav__link {
+    display: block;
+    padding: 0.5em 0.8em;
+    border-radius: 0.35rem;
+    color: #fff;
+    background: #315a71;
+    text-decoration: none;
+}
+.main-nav__link:hover {
+    background: #437188;
+}
+.panel {
+    min-width: 0;
+    padding: var(--gap);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: 0 0.15rem 0.45rem #2034430b;
+}
+.panel > h2 {
+    margin-bottom: 0.8rem;
+}
+.panel__note {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+.stack {
+    display: grid;
+    gap: var(--gap);
+    min-width: 0;
+    align-content: start;
+}
+.metric-card {
+    min-width: 0;
+    padding: max(0.75rem, 1vw);
+    border: 1px solid var(--border);
+    border-top: 0.25rem solid #287861;
+    border-radius: var(--radius);
+    background: #f7fafb;
+}
+.metric-card--warning {
+    border-top-color: #b7791f;
+}
+.metric-card--idle {
+    border-top-color: #84939f;
+}
+.metric-card__value {
+    margin-block: 0.45rem;
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+    font-weight: 700;
+}
+.metric-card__note {
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+.status {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.2em 0.6em;
+    border-radius: 0.3rem;
+    color: #195440;
+    background: #d9eee6;
+    font-size: 0.8rem;
+}
+.status--warning {
+    color: #70480a;
+    background: #faedce;
+}
+.status--idle {
+    color: #425765;
+    background: #e2e8ed;
+}
+.event-log__list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+}
+.event-log__item {
+    padding: 0.65rem;
+    border-left: 0.2rem solid #91a9b8;
+    background: #eef4f7;
+    font-size: 0.9rem;
+}
+.side-nav {
+    display: flex;
+    gap: 0.5rem;
+}
+.side-nav__link {
+    display: block;
+    padding: 0.65em 0.85em;
+    border-radius: 0.35rem;
+    background: #e6eff5;
+    text-decoration: none;
+}
+.faq__item {
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--border);
+}
+.faq__item summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+.faq__item p {
+    margin-top: 0.6rem;
+    color: var(--muted);
+}
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+.telemetry-table {
+    width: 100%;
+    min-width: 33rem;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+.telemetry-table th, .telemetry-table td {
+    padding: 0.65rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+.telemetry-table th {
+    background: #e6eff5;
+}
+
+/* ---------- Вложенные сетки продвинутого уровня ---------- */
+.cards.cards--single {
+    grid-template-columns: minmax(0, 1fr);
+}
+.cards.cards--adaptive {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}

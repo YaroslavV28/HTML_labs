@@ -1,0 +1,66 @@
+/* ---------- Mobile First: смартфон ---------- */
+.layout, .cards, .faq, .menu-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--gap);
+    align-items: start;
+}
+.side-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+/* ---------- Планшет: от 768 px ---------- */
+@media (min-width: 768px) {
+    .cards, .faq, .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .layout--advanced {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+    .layout--advanced > .panel--navigation {
+        grid-column: 1 / -1;
+    }
+}
+/* ---------- Десктоп: от 1024 px ---------- */
+@media (min-width: 1024px) {
+    .layout--general {
+        grid-template-columns: minmax(0, 1fr) clamp(14rem, 23vw, 20rem);
+    }
+    .layout--medium {
+        grid-template-columns: clamp(11rem, 20vw, 15rem) minmax(0, 1fr);
+    }
+    .layout--advanced {
+        grid-template-columns: clamp(10rem, 15vw, 15rem) minmax(0, 1fr) clamp(12rem, 20vw, 18rem);
+    }
+    .layout--advanced > .panel--navigation {
+        grid-column: auto;
+    }
+    .side-nav {
+        flex-direction: column;
+    }
+    .page--advanced {
+        padding-top: calc(var(--header-height) + 1rem);
+    }
+    .page--advanced .page__header {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 5;
+        min-height: var(--header-height);
+        padding-block: 0.7rem;
+    }
+    .page--advanced [id] {
+        scroll-margin-top: calc(var(--header-height) + 1rem);
+    }
+    .faq {
+        gap: max(1rem, 2vw);
+    }
+}
+/* ---------- Широкий монитор ---------- */
+@media (min-width: 1440px) {
+    .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .layout--general .cards {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}

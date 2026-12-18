@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мониторинг окружающей среды</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+</head>
+<body class="page">
+    <header class="page__header">
+        <div class="page__header-inner">
+            <div>
+                <h1>Мониторинг окружающей среды</h1>
+                <p class="page__subtitle">Общий пример · Mobile First</p>
+            </div>
+            <nav class="main-nav" aria-label="Основная навигация"><a class="main-nav__link" href="../index.html">Все задания</a><a class="main-nav__link" href="#sensors">Датчики</a><a class="main-nav__link" href="#log">Журнал</a><a class="main-nav__link" href="desktop.html">Desktop First</a></nav>
+        </div>
+    </header>
+    <main class="page__main">
+<div class="layout layout--general"><section class="panel" id="sensors">
+<h2>Показатели окружающей среды</h2>
+<div class="cards">
+<article class="metric-card">
+    <h3>Температура</h3>
+    <p class="metric-card__value">21,4 °C</p>
+    <p class="metric-card__note">Датчик T-01</p>
+    <span class="status">Норма</span>
+</article>
+<article class="metric-card metric-card--warning">
+    <h3>Влажность</h3>
+    <p class="metric-card__value">82 %</p>
+    <p class="metric-card__note">Превышение порога</p>
+    <span class="status status--warning">Внимание</span>
+</article>
+<article class="metric-card">
+    <h3>Давление</h3>
+    <p class="metric-card__value">748 мм рт. ст.</p>
+    <p class="metric-card__note">Датчик P-03</p>
+    <span class="status">Норма</span>
+</article>
+<article class="metric-card">
+    <h3>Освещённость</h3>
+    <p class="metric-card__value">420 лк</p>
+    <p class="metric-card__note">Датчик L-02</p>
+    <span class="status">Норма</span>
+</article>
+</div>
+</section><aside class="panel" id="log">
+<h2>Журнал событий</h2>
+<ul class="event-log__list"><li class="event-log__item">12:04 — Влажность выше нормы</li><li class="event-log__item">11:52 — Датчик P-03 в норме</li><li class="event-log__item">11:30 — Плановая калибровка T-01</li></ul>
+</aside></div>
+    </main>
+    <footer class="page__footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+</body>
+</html>
