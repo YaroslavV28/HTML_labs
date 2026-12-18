@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дашборд цифрового двойника</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="dashboard__sidebar">
+            <p class="dashboard__logo">Цифровой двойник</p>
+            <nav class="nav" aria-label="Разделы панели">
+                <a class="nav__link" href="#components">Компоненты</a>
+                <a class="nav__link" href="#events">События</a>
+                <a class="nav__link" href="#box">Box-sizing</a>
+                <a class="nav__link" href="#margin">Отступы</a>
+                <a class="nav__link" href="#overflow">Переполнение</a>
+                <a class="nav__link nav__link--home" href="../index.html">Все задания</a>
+            </nav>
+            <p class="dashboard__note">Учебный макет · ЛР №5</p>
+        </aside>
+        <main class="dashboard__main">
+            <header class="topbar">
+                <div>
+                    <h1>Дашборд цифрового двойника</h1>
+                    <p class="muted">Вариант №14 · Средний уровень</p>
+                </div>
+                <div class="topbar__status">
+                    <span class="status status--ok">Демо</span>
+                    <time datetime="2026-12-18T10:15:22">10:15:22</time>
+                </div>
+            </header>
+        <section class="panel" id="components">
+            <h2>Компоненты цифрового двойника</h2>
+            <div class="cards">
+            <article class="card card--ok">
+                <h3 class="card__title">Модель двигателя</h3>
+                <p class="card__value">Синхронно</p>
+                <p>Версия модели 1.2</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            <article class="card card--ok">
+                <h3 class="card__title">Контур охлаждения</h3>
+                <p class="card__value">Синхронно</p>
+                <p>Версия модели 1.0</p>
+                <span class="status status--ok">Норма</span>
+            </article>
+            <article class="card card--warning">
+                <h3 class="card__title">Модуль питания</h3>
+                <p class="card__value">Отклонение</p>
+                <p>Проверка модели</p>
+                <span class="status status--warning">Внимание</span>
+            </article>
+            <article class="card card--idle">
+                <h3 class="card__title">Контроллер</h3>
+                <p class="card__value">Ожидание</p>
+                <p>Следующее обновление</p>
+                <span class="status status--idle">Ожидание</span>
+            </article>
+            </div>
+        </section>
+        <section class="panel" id="events">
+            <h2>События</h2>
+            <ul class="event-log">
+                <li>10:12 — Модель загружена</li>
+                <li>10:14 — Данные синхронизированы</li>
+                <li>10:15 — Модуль питания отмечен для проверки</li>
+            </ul>
+        </section>
+        <section class="panel" id="box">
+            <h2>Сравнение box-sizing</h2>
+            <p class="muted">Одинаковые width: 220px, height: 48px, padding: 12px и border: 2px. Различается только box-sizing.</p>
+            <div class="box-demo">
+                <div class="box-demo__item box-demo__item--content">content-box · 248 px</div>
+                <div class="box-demo__item">border-box · 220 px</div>
+            </div>
+        </section>
+        <section class="panel" id="margin">
+            <h2>Схлопывание margin</h2>
+            <div class="demo-row">
+                <article class="demo-card">
+                    <h3>Обычный поток: 24 px</h3>
+                    <div class="margin-demo">
+                        <p>margin-bottom: 24px</p>
+                        <p>margin-top: 16px</p>
+                    </div>
+                </article>
+                <article class="demo-card">
+                    <h3>Flexbox: 40 px</h3>
+                    <div class="margin-demo margin-demo--flex">
+                        <p>margin-bottom: 24px</p>
+                        <p>margin-top: 16px</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="panel" id="overflow">
+            <h2>Длинная подпись компонента</h2>
+            <div class="demo-row">
+                <article class="demo-card">
+                    <h3>Без min-width: 0</h3>
+                    <div class="long-demo">
+                        <div class="long-demo__text"><p class="long-demo__label">Демонстрационный_компонент_с_длинным_идентификатором_001</p></div>
+                        <span class="status status--ok">ОК</span>
+                    </div>
+                </article>
+                <article class="demo-card">
+                    <h3>С min-width: 0 и ellipsis</h3>
+                    <div class="long-demo">
+                        <div class="long-demo__text long-demo__text--fit"><p class="long-demo__label" title="Демонстрационный_компонент_с_длинным_идентификатором_001">Демонстрационный_компонент_с_длинным_идентификатором_001</p></div>
+                        <span class="status status--ok">ОК</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+            <footer class="footer">Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+        </main>
+    </div>
+</body>
+</html>
