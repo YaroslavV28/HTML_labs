@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор площадей</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/task-1-area.js" defer></script>
+</head>
+<body>
+  <header><div><h1>Калькулятор площадей</h1><p>Общий пример · вычисления и проверка ввода</p></div><div class="controls"><a href="../index.html">Все задания</a></div></header>
+  <main><section class="panel"><h2>Параметры фигуры</h2><form id="form" novalidate><label>Фигура<select id="figure"><option value="rect">Прямоугольник</option><option value="circle">Круг</option><option value="triangle">Треугольник</option></select></label><label>Параметр A (длина / радиус / основание)<input id="a" type="number" value="10" ></label><label>Параметр B (ширина / высота)<input id="b" type="number" value="5" ></label><button type="submit">Вычислить</button></form><div id="result" class="result" role="status" aria-live="polite">Результат появится здесь.</div></section><section class="panel"><h2>Таблица площадей круга</h2><pre id="circle-table"></pre></section></main>
+  <footer>Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+</body>
+</html>
