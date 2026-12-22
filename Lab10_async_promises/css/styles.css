@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+:root { font-family: "Segoe UI", Arial, sans-serif; color: #20333d; background: #edf2f4; line-height: 1.5; }
+body { margin: 0; }
+.wrap { width: min(94%, 76rem); margin: 1rem auto; }
+header { background: #205466; color: white; border-radius: .75rem; padding: 1.4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; }
+header a { color: white; }
+h1, h2, h3, p { margin: 0 0 .65rem; }
+h1 { font-size: clamp(1.45rem, 3vw, 2rem); }
+h2 { font-size: 1.15rem; }
+h3 { font-size: 1rem; }
+header p { margin: 0; }
+main { margin-top: 1rem; }
+.panel, .card { background: white; border: 1px solid #cdd8dd; border-radius: .75rem; padding: 1.2rem; box-shadow: 0 2px 6px #20333d0b; min-width: 0; }
+.panel { margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.card { border-top: 4px solid #205466; }
+.card a { color: #205466; font-weight: 700; }
+.controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; margin: .75rem 0; }
+label { display: grid; gap: .3rem; }
+button, select, input { font: inherit; padding: .6rem .8rem; border-radius: .4rem; border: 1px solid #b7c8ce; max-width: 100%; }
+button { color: white; background: #205466; font-weight: 600; cursor: pointer; border-color: #205466; }
+button:disabled { opacity: .5; cursor: wait; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #16785d; outline-offset: 3px; }
+.output { padding: .9rem; background: #edf2f4; border-left: 4px solid #246c58; border-radius: .4rem; white-space: pre-wrap; overflow-wrap: anywhere; min-height: 3rem; margin: .6rem 0 0; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { padding: .55rem; text-align: left; border-bottom: 1px solid #d5dfe3; }
+th { background: #e4eef2; }
+footer { text-align: center; color: #50636d; font-size: .85rem; padding: 1.2rem 0; }
+.note { color: #50636d; font-size: .92rem; }
