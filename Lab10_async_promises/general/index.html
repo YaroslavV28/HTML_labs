@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Асинхронная загрузка телеметрии РЭС</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/helpers.js" defer></script>
+    <script src="../js/general.js" defer></script>
+</head>
+<body><div class="wrap">
+    <header><div><h1>Асинхронная загрузка телеметрии РЭС</h1><p>Общий пример</p></div><a href="../index.html">Все задания</a></header>
+    <main><section class="panel"><h2>Проверка асинхронных операций</h2><p>Все данные условные; используется имитация через setTimeout. Реальные устройства и сеть не задействованы.</p><p class="note">Нажмите кнопку в нужном блоке. Результат и сообщения об ошибках выводятся на страницу и в консоль.</p></section><div class="grid"><section class="panel"><h2>Цепочка then / catch / finally</h2><div class="controls"><button id="btn-chain">Запустить цепочку</button></div><div class="output" id="out-chain" role="status">Ожидание запуска.</div></section><section class="panel"><h2>async/await и try/catch</h2><div class="controls"><button id="btn-async">Получить данные</button></div><div class="output" id="out-async" role="status">Ожидание запуска.</div></section><section class="panel"><h2>Обработка ошибки</h2><div class="controls"><button id="btn-error">Показать ошибку</button></div><div class="output" id="out-error" role="status">Ожидание запуска.</div></section><section class="panel"><h2>Promise.all — параллельная загрузка</h2><div class="controls"><button id="btn-all">Загрузить все</button></div><div class="output" id="out-all" role="status">Ожидание запуска.</div></section><section class="panel"><h2>Promise.race — таймаут</h2><div class="controls"><button id="btn-race">Запустить с таймаутом</button></div><div class="output" id="out-race" role="status">Ожидание запуска.</div></section><section class="panel"><h2>Promise.allSettled — частичные ошибки</h2><div class="controls"><button id="btn-settled">Проверить частичный отказ</button></div><div class="output" id="out-settled" role="status">Ожидание запуска.</div></section></div></main>
+    <footer>Сафонов Ярослав Витальевич · ПИЖ-б-о-26-2 · 2026</footer>
+</div></body>
+</html>
